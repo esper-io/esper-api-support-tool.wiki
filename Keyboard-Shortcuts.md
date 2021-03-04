@@ -1,7 +1,6 @@
 | Action  | Keyboard Shortcut |
 | ------------- | ------------- |
 | Help  | F1  |
-| Help  | F1  |
 | Add New Endpoint | CTRL + O (Coming Soon: CTRL + A) |
 | Open Device CSV | CTRL + D (Coming Soon: CTRL + O) |
 | Save Grid Info | CTRL + S |
