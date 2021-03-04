@@ -66,12 +66,33 @@ Once the Action has been selected, click on the Run button. Depending on the num
 
 NOTE: The Configuration menu option will be disabled when executing certain operations, in order to prevent network request errors. These operations include: the actions in the Action Input, the Device Grid Action(s), and running Commands (Coming Soon). The menu option will be e-enabled once the operation has been completed.
 
+# Obtain Device Information From a Group
+Once a configuration has been loaded, you should be able to select a Group under the “Choose a Group” dropdown.
+
+Once a Group is selected, you are ready to perform an action on that Group. To display device and network information select the “Show - Device Info & Network Security Report” under the “Action to apply” dropdown.
+
+Once the Action has been selected, click on the Run button. Depending on the number of devices in the group selected, you shall see the information displayed in the two grids on the right-hand side shortly. A progress bar located on the bottom right of the application should help indicate when the action is completed.
+
+NOTE: The Configuration menu option will be disabled when executing certain operations, in order to prevent network request errors. These operations include: the actions in the Action Input, the Device Grid Action(s), and running Commands (Coming Soon). The menu option will be e-enabled once the operation has been completed.
+
 
 # Obtain Device Information From a Single Device
 Obtaining Device Information for a single device follows the same procedure as when obtaining information from a Group. However, this time after selecting your Group, you will want to choose a Device from the “Choose a Specific Device (Optional)” dropdown. The dropdown should show the devices that belong to the chosen group.
 
 NOTE: If the specific device dropdown is not selectable, you may have disabled the option to use specific devices. Check the Preferences pane and enable it if that is the case.
 Obtain Device Information From External CSV File
+If you have saved the Device Information, see the “Saving Device Information” section for details, from a previous run you can upload that data into the API Support Tool. 
+
+To do this you will first need to make sure you have loaded a Configuration, see the “Loading the Configuration” section for details. 
+
+NOTE: In order to apply an action for a device or a group you will need to select the appropriate Configuration, you cannot use another Configuration to apply an action to devices that don’t belong within that Enterprise’s Configuration. 
+
+After a Configuration has been loaded, and selected, you will need to click on the File Menu and select the “Open Device CSV” menu item. You can also use the keyboard shortcut, CTRL + D. Then you will need to select your file.
+
+You should see the Device Information Grid populate with the data from the CSV, assuming the file was valid in the first place. From there you can edit and apply actions to the listed devices.
+
+
+# Obtain Device Information From External CSV File
 If you have saved the Device Information, see the “Saving Device Information” section for details, from a previous run you can upload that data into the API Support Tool. 
 
 To do this you will first need to make sure you have loaded a Configuration, see the “Loading the Configuration” section for details. 
