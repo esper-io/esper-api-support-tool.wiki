@@ -1,4 +1,4 @@
-# Adding a Endpoint
+# Adding An Endpoint
 Upon starting the tool for the first time you will see a prompt asking for information required to run the tool. 
 
 The required information you will need to fill out the form is:
