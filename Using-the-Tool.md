@@ -22,6 +22,23 @@ A prompt will appear asking you to confirm your decision. Clicking yes will proc
 
 An Endpoint can only be re-added once it has been deleted.
 
+# User Management
+ To add, modify, or delete Users in bulk navigate to the File menu and select the "Manage Users" menu item. Alternatively, you can use the keyboard shortcut CTRL + U. 
+
+NOTE: Please ensure that you are on the Endpoint that you want to manage Users for.
+
+A prompt should appear. Please select the action you wish to perform from the dropdown: Add, Modify, or Delete.
+
+If you don’t have a CSV ready, please click the Download button for a CSV file that you can fill in. Once the CSV file is ready, you can upload it by clicking the “Upload” button.
+
+NOTE: You can use Group names or their IDs. If you wish for a User to have access to multiple Groups, please separate each group entry with a comma. For example, an entry might look like: 
+
+_"Best","Test","test@best.com","besttest","!@#$@%","Group Admin","Test,Lab,Hotel d' Vine"_
+
+Depending on the action, the tool will read in the valid entries in the file and display them in the preview grid.Once you have confirmed that all the entries in the Preview match press the “Execute” button located in the lower-right corner of the prompt. You will be prompted to confirm your decision.
+
+A progress bar prompt will appear, once finished that prompt will be replaced with a summary of results based off that action.
+
 
 # Toolbar Icons
 * The following are the available options present in the Toolbar.
