@@ -23,22 +23,23 @@ A prompt will appear asking you to confirm your decision. Clicking yes will proc
 An Endpoint can only be re-added once it has been deleted.
 
 # User Management
- To add, modify, or delete Users in bulk navigate to the File menu and select the "Manage Users" menu item. Alternatively, you can use the keyboard shortcut CTRL + U. 
+To add, modify, or delete Users in bulk navigate to the File menu and select the "Manage Users" menu item. Alternatively, you can use the keyboard shortcut CTRL + U. 
 
 NOTE: Please ensure that you are on the Endpoint that you want to manage Users for.
 
 A prompt should appear. Please select the action you wish to perform from the dropdown: Add, Modify, or Delete.
 
 If you don’t have a CSV ready, please click the Download button for a CSV file that you can fill in. Once the CSV file is ready, you can upload it by clicking the “Upload” button.
-
 NOTE: You can use Group names or their IDs. If you wish for a User to have access to multiple Groups, please separate each group entry with a comma. For example, an entry might look like: 
-
-_"Best","Test","test@best.com","besttest","!@#$@%","Group Admin","Test,Lab,Hotel d' Vine"_
-
+"Best","Test","test@best.com","besttest","!@#$@%","Group Admin","Test,Lab,Hotel d' Vine"
+The available roles to a user are:
+Enterprise Admin
+Group Admin
+Group Viewer
+Viewer
 Depending on the action, the tool will read in the valid entries in the file and display them in the preview grid.Once you have confirmed that all the entries in the Preview match press the “Execute” button located in the lower-right corner of the prompt. You will be prompted to confirm your decision.
 
 A progress bar prompt will appear, once finished that prompt will be replaced with a summary of results based off that action.
-
 
 # Toolbar Icons
 * The following are the available options present in the Toolbar.
@@ -262,3 +263,13 @@ The Support Tool will attempt to go through the Source Template and prepare it t
 Clicking the OK button will continue the cloning process, where it will then download any wallpapers from the source template and then upload them to the destination endpoint and then upload the converted source template to the destination endpoint.
 
 Once the template’s upload request has finished a prompt will appear notifying the User whether or not the upload has failed or succeeded.
+
+# Remove Non-Whitelisted Access Points
+
+To remove saved networks, except for a select few, you can select the “Remote Non-Whitelisted Wifi Access Point” action from the “Select Action” dropdown and the Group and or Devices you wish to apply the action on.
+
+You will be prompted to enter the SSIDs of the networks you don’t wish to be removed from the device, if present. If you want to whitelist multiple networks, please separate each SSID with a comma.
+
+Once you finish listing the networks you want whitelisted, press the OK button. You should then be greeted with a prompt asking for confirmation of your decision.
+
+If the list looks valid and you wish to proceed press the OK button. The action should run and once finished you should see a prompt that displays the last known statuses for the issued commands.
