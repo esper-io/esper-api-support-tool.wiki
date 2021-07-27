@@ -273,3 +273,27 @@ You will be prompted to enter the SSIDs of the networks you don’t wish to be r
 Once you finish listing the networks you want whitelisted, press the OK button. You should then be greeted with a prompt asking for confirmation of your decision.
 
 If the list looks valid and you wish to proceed press the OK button. The action should run and once finished you should see a prompt that displays the last known statuses for the issued commands.
+
+# Managing Groups
+Start off by opening the Run menu, then look under the Group submenu. Click on the “Manage Groups” option.
+
+## Managing a Single Group
+If not already, click on the Single tab. A list of groups should be displayed in a tree layout. Below the tree list, there are three actions you can apply to a selected Group.
+
+* Add - Add a Subgroup
+* Rename - Rename the Group
+* Delete - Delete the Group (Only available if it has no child groups)
+
+When you apply Add or Rename you will be prompted to type in the new name for the Group/Subgroup.
+
+## Managing Many Groups
+If not already, click on the Bulk tab. You can upload a CSV file to edit many groups at one time. The data within that CSV will be presented in the grid. Which you can then further edit, if need be.
+
+The CSV will need three fields at most:
+
+* Group Name - The name of the Group you want to apply the change or the name of the group you want to create.
+* Parent Group Identifier - The name or Id of the Parent Group
+* New Group Name - The new name you wish to rename the group to. Only required for the Rename action.
+
+**NOTE:** If there are multiple groups with the same name on your endpoint, the chosen action may not affect the correct group. We will apply the action on the first match. To avoid this you can try using the Group Id as the identifier for the Parent Group instead of its name. 
+
