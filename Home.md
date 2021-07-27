@@ -26,5 +26,6 @@ OS: Mac, Windows
 |[Setting Multi-App Mode](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#setting-multi-app-mode)|
 |[Running Commands](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#running-commands)|
 |[Cloning Templates Between Two Endpoints](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#cloning-templates-between-two-endpoints)|
+|[Managing Groups](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#managing-groups)|
 |------|
 |[Keyboard Shortcut](https://github.com/esper-io/esper-api-support-tool/wiki/Keyboard-Shortcuts)|
