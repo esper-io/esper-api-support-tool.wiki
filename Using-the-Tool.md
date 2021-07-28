@@ -297,3 +297,11 @@ The CSV will need three fields at most:
 
 **NOTE:** If there are multiple groups with the same name on your endpoint, the chosen action may not affect the correct group. We will apply the action on the first match. To avoid this you can try using the Group Id as the identifier for the Parent Group instead of its name. 
 
+# Move Device(s)
+To change the Group a device belongs to, select the Group and then the Device(s) from the selection prompts, as if you were generating a report for a select few devices.
+
+Then either select the “Action - > Move Device to new Group” option under the Action dropdown and click the Run button or navigate to the Group submenu under the Run Menu and select the “Move Device(s)” option.
+
+A familiar prompt should appear, it should look like the Group Selection prompt. Find and select the Group you wish to move the device to and select the OK button.
+
+A message prompt should appear alerting you of the results of the action.
