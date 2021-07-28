@@ -1,8 +1,8 @@
 | Action  | Keyboard Shortcut |
 | ------------- | ------------- |
 | Help  | F1  |
-| Add New Endpoint | CTRL + O (Coming Soon: CTRL + A) |
-| Open Device CSV | CTRL + D (Coming Soon: CTRL + O) |
+| Add New Endpoint | CTRL + A |
+| Open Device CSV | CTRL + O |
 | Save Grid Info | CTRL + S |
 | Quit | CTRL + Q |
 | Preferences | CTRL + SHIFT + P |
@@ -12,4 +12,8 @@
 | View Console Logs | CTRL + L |
 | EQL Search (Coming Soon) | CTRL + F |
 | Collection EQL Search (Coming Soon) | CTRL + SHIFT + F |
+| Manage Users | CTRL + U |
+
+
+
 
