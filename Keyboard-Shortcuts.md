@@ -10,8 +10,8 @@
 | Execute Command | CTRL + SHIFT + C |
 | Clone Template | CTRL + SHIFT + T |
 | View Console Logs | CTRL + L |
-| EQL Search (Coming Soon) | CTRL + F |
-| Collection EQL Search (Coming Soon) | CTRL + SHIFT + F |
+| EQL Search | CTRL + F |
+| Collection EQL Search | CTRL + SHIFT + F |
 | Manage Users | CTRL + U |
 
 
