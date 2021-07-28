@@ -13,6 +13,8 @@
 | EQL Search | CTRL + F |
 | Collection EQL Search | CTRL + SHIFT + F |
 | Manage Users | CTRL + U |
+| Manage Group | CTRL + G |
+| Move Device(s) | CTRL + M |
 
 
 
