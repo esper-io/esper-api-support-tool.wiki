@@ -26,6 +26,8 @@ OS: Mac, Windows
 |[Setting Multi-App Mode](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#setting-multi-app-mode)|
 |[Running Commands](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#running-commands)|
 |[Cloning Templates Between Two Endpoints](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#cloning-templates-between-two-endpoints)|
+|[Set App State for Particular App](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#set-app-state-for-particular-app)|
+|[Set App State for All Apps on Device](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#set-app-state-for-all-apps-on-device)|
 |[Managing Groups](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#managing-groups)|
 |[Move Device(s)](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#move-devices)|
 |------|
