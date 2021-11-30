@@ -55,24 +55,57 @@ A progress bar prompt will appear, once finished that prompt will be replaced wi
 # Setting Preferences
 To set your preferences, you will need to open the Preference window by selecting the “Preferences” menu item under the Edit menu option. You can also use the keyboard shortcut, CTRL + SHIFT + P. You should see the following window appear.
 
-* Enable Device Selection
-     * Allows the user to specify what device in a group they want to take action on.
-* API Request Limit
-     * The maximum amount of devices the API should return data about. E.g. If set to 5, it will only return info about 5 devices, even when there are more devices in a Group.
-* API Request Offset
-     * If the limit is below the amount of devices in a group, you can change this to set what page of information you get back from the API.
-     * Recommended: 0
-* Command Timeout (seconds)
-     * How long should we wait for a Command to finish before timing out.
-     * Min value: 0
-* Enable Grid Refresh
-     * Allow for the fetching of data to update the information within the Grids. Only for datasets of 500 devices or less.
-* Grid Refresh Rate (seconds)
-     * How often the Grid information update should occur, in seconds.
-* Fetch All Installed Applications (COMING SOON)
-     * Fetch all applications that are installed on the device, including those that are hidden.
-* Show Application’s Package Name(COMING SOON)
-     * Display an Application’s package name (e.g., In the Grids Tag column, or in the Application Input)
+* General
+     * Enable Device Selection
+          * Allows the user to specify what device in a group they want to take action on.
+
+     * API Request Limit
+          * The maximum amount of devices the API should return data about. E.g. If set to 5, it will only return info about 5 devices, even when there are more devices in a Group.
+     * Font Size
+     * Save only visible columns
+          * When saving to a CSV file, only the columns visible in the Grids will be saved to the file.
+     * Fetch all devices in one page
+          * Attempts to fetch all devices for the selected in one page, should the number of devices exceed the API Request limit.
+     * Show Disabled Devices
+          * Show devices that are disabled in the reports (e.g. devices that have been removed from the Esper Dashboard)
+* Command
+     * Command Timeout (seconds)
+          * How long should we wait for a Command to finish before timing out. Min value: 0
+     * Reach Queued Command State Only
+          * Make the tool wait until the Command reaches the Queued state. Tool will not wait for other states.
+     * Use Json Input for Commands
+          * Use the older json input method for command creation.
+     * Device Type
+          * Type of devices the commands should run on.
+               * All - Both Active and Inactive
+               * Active - Online Devices
+               * Inactive - Offline Devices
+     * Date Delta for Alias Command
+          * Schedule how long the Alias command should last before expiring.
+* Grid
+     * Allow Column Resizing
+          * Allow user to resize columns
+     * Sync Grid’s Vertical Position
+          * Sync Grid’s vertical scrollbar position. Sync is disabled once sorted.
+     * Only show immediate subgroups
+          * Only show the immediate subgroups for a particular group. If not enabled it will show all subgroups levels in the grid.
+     * Load X Number of Devices in Grid
+          * Will only load a specified amount of devices into the grid at a time. More of the same amount will be loaded once the user has scrolled down far enough.
+     * Replace Serial Number with Custom
+          * Replaces Serial Number entry with Custom Serial Number, if available.
+* Application
+     * Fetch All Installed Applications
+          * Fetch all applications that are installed on the device, including those that are hidden.
+     * Show Application’s Package Name
+          * Display an Application’s package name (e.g., In the Grids Tag column, or in the Application Input)
+     * Get Applications for each device
+          * Fetch all applications for every device within a group. Performance may be slower if enabled.
+     * Set App State to SHOW before Set Kiosk
+          * Set App State to SHOW before setting the application as a Kiosk app on device.
+* Prompt
+     * Grid Confirmation Prompt
+     * Template Confirmation Prompt
+
 
 Modify and available Preferences and click on the Apply button to set and save those preferences.
 Obtain Device Information From a Group
@@ -162,7 +195,7 @@ NOTE: Tags will be stripped of excess whitespace.
 
 Rows that have their Tag or Alias cells modified will be highlighted in a light blue color, until the modification is reverted or the change has been pushed.
 
-Once you have entered all aliases  and or tags to each device you want modified, we will need to apply those changes. To do this select “Action - > Set Device Alias & Tags” in the “Device Grid Actions” dropdown.
+Once you have entered all aliases and or tags to each device you want modified, we will need to apply those changes. To do this select “Action - > Set Device Alias & Tags” in the action dropdown list.
 
 Once that action has been selected, click on the run button. On the first device action you should see a confirmation prompt like the one below.
 
@@ -175,20 +208,16 @@ NOTE: You will need to be on the same endpoint configuration that hosts those de
 The Device grid will update to show the tags that the device has been modified with and also highlight any device’s row should an action have failed on that device, in this case the rows will be highlighted in a red color, or the action’s status is uncertain in its completion, where the row will be highlighted in an orange color.
 
 
-# Setting Kiosk Mode
-To set a group or device to Kiosk Mode you will need to begin by selecting a Group and or device from the respective dropdown lists and select the “Action -> Set Kiosk Mode” from the action’s dropdown.
+# Setting Device Mode
+To set a group or device to Kiosk Mode or Multi app mode you will need to begin by selecting a Group and or device from the respective dropdown lists and select the “Action -> Set Device Mode” from the action’s dropdown.
 
-Then you will need to select an application to set as the main Kiosk from the “Application for Kiosk Mode” dropdown and then select the run button.
+If you intend to set the devices into Kiosk mode, you will need to select an Application from the Application Tab.
 
-NOTE: If you have chosen a specific device, the application dropdown will show the applications that can be set on that device. Please make sure that the application you wish to set is installed on all devices in a Group before trying to set it to as the Kiosk app.
+NOTE: If you have chosen a specific device, the application dropdown will show the applications that can be set on that device. Please make sure that the application you wish to set is installed on all devices in a Group before trying to set it as the Kiosk app.
 
-After the action has been completed, you should see a prompt alerting you to check the Esper Console for details on the progress of the Set Kiosk Command. You can also reload the Device Information Grid at a later point in time to check Mode each device is on.
+Click the run button, when you are ready to run. A prompt will appear asking which device mode you would like to apply to your selection. Click on your selection then press the OK button, the tool will then process the action.
 
-
-# Setting Multi-App Mode
-To set a group or device to Multi-App Mode you will need to select a Group, and or device, from their respective dropdown lists and then select the “Action -> Set Multi-App Mode” from the action dropdown list.
-
-From there you can select the Run Button to apply the action. You should see a Progress Check prompt, similar to the one shown in the “Setting Kiosk Mode” section, once the action has been started. You can also reload the Device Information Grid at a later point in time to check Mode each device is on.
+After the action has been completed, you should see a prompt alerting you on the progress of the device mode Command(s). You can also reload the Device Information Grid at a later point in time to check the Mode each device is on.
 
 
 # Clear App Data
@@ -263,6 +292,23 @@ The Support Tool will attempt to go through the Source Template and prepare it t
 Clicking the OK button will continue the cloning process, where it will then download any wallpapers from the source template and then upload them to the destination endpoint and then upload the converted source template to the destination endpoint.
 
 Once the template’s upload request has finished a prompt will appear notifying the User whether or not the upload has failed or succeeded.
+
+# Set App State for Particular App
+Once you have selected the necessary Groups, and or devices, in the action dropdown list, select the following item, “Action -> Set App’s State to…”.
+
+The Application prompt should then be available. Select an app from the prompt. Then select the run button to process the action. A prompt should appear asking which App State you would like to set. Select the desired state and click the OK button.
+
+A prompt should appear when the action is completed, similar to when doing the Setting Kiosk or Setting Multi-App mode actions.
+
+# Set App State for All Apps on Device
+If you have populated the grid, either from fetching the info from the tool or importing it from a CSV file, you can set the state of all applications of the devices listed within the grid. To set the stat of all applications select  “Action -> Set App’s State to…” under the Grid Actions section.
+
+NOTE: The applications affected will be dependent on some of the Application Settings.
+
+Then select the run button to process the action. Like the General Action of the same name, a prompt will appear asking which state you would like to set. Select the desired state and click the OK button.
+
+A prompt should appear when the action is completed, similar to when doing the Setting Kiosk or Setting Multi-App mode actions.
+
 
 # Remove Non-Whitelisted Access Points
 
