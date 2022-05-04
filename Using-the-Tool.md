@@ -320,6 +320,16 @@ Once you finish listing the networks you want whitelisted, press the OK button. 
 
 If the list looks valid and you wish to proceed press the OK button. The action should run and once finished you should see a prompt that displays the last known statuses for the issued commands.
 
+# Get Installed Devices
+To obtain a list of devices that have a specific Enterprise application, you will need to select the “Get Installed Devices” option under the Run>Applications menu or use the keyboard shortcut, CTRL + SHIFT + I.
+
+
+A prompt should appear. One the left-side pane a list of Enterprise Applications should appear. Once you select an application, the right-side pane should populate a list of versions of that application that have been uploaded to your endpoint.
+
+You can also filter the list of applications by typing into the search input box.
+
+Once you select a version and select the “OK” button, the tool will fetch a list of devices that have the matching selection and populate those devices into the grids.
+
 # Managing Groups
 Start off by opening the Run menu, then look under the Group submenu. Click on the “Manage Groups” option.
 
