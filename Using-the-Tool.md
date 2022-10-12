@@ -300,6 +300,64 @@ The Application prompt should then be available. Select an app from the prompt. 
 
 A prompt should appear when the action is completed, similar to when doing the Setting Kiosk or Setting Multi-App mode actions.
 
+# Cloning Templates Between Two Tenants
+In order to clone a template from the source Tenant to the destination Tenant, you will need to add both configurations to the Authentication CSV.
+
+To start the cloning process, first load a Tenant that has Templates enabled. Then select the “Run” menu and then click on the “Clone Template” menu item under the “Clone” sub menu. Alternatively, you can use the keyboard shortcut, CTRL + SHIFT + T.
+
+A will appear. Select the two tenants using the Source Tenant and Destination Tenant choice selectors.
+
+Once a Source Tenant has been selected, templates will be loaded into the left pane under the Source Template section. Once a particular template has been selected, that template’s information will be populated in the right-hand pane of the same section.
+
+Once you have confirmed which template you want to clone and its destination, the Clone button should be enabled. Click that to start the Cloning process. 
+
+The Support Tool will attempt to go through the Source Template and prepare it to be cloned to its destination. This includes downloading any applications that may be missing from the destination Tenant and uploading them. Once that has been completed, a prompt will appear, unless disabled previously, to notify the user of any missing applications, should that application’s download or upload have failed.
+
+Clicking the OK button will continue the cloning process, where it will then download any wallpapers from the source template and then upload them to the destination Tenant and then upload the converted source template to the destination Tenant.
+
+Once the template’s upload request has finished a prompt will appear notifying the User whether or not the upload has failed or succeeded.
+
+# Cloning Blueprint Between Tenants
+If you don’t see Provisioning Templates, then it is likely that you are the new experience that is being gradually rolled out, which includes Blueprints. Blueprints is a similar concept to Templates, except that future changes can be cascaded to devices that were provisioned with that Blueprint.
+
+In order to clone a Blueprint, you will first need to be on a Tenant that supports Blueprints. This will enable the “Clone Blueprint Across Tenants” option below the Template cloning menu option. Alternatively, you can use the keyboard shortcut: CTRL + SHIFT + B.
+
+It will then open the following dialog. Here you can follow a similar process as when cloning a Template. Select your source and destination Tenants, select the Blueprint you wish to clone, and which destination Group you wish the Blueprint will be applied to.
+
+Once you have finished your selections, select the “OK” button. A progress dialog should appear and indicate the status of the cloning attempt.
+
+Once it has finished a dialog should appear indicating the result of the cloning attempt.
+
+
+#Push New App to Blueprint
+For Users that have access to the Blueprint experience, you may desire to push an application to multiple Blueprints. For example, if you want to roll-out a new update for one of your Enterprise applications. 
+
+Normally, you would have to traverse through each group and modify the Blueprint to update the Blueprint with the new Application Version. However, now you can push a new app version more easily.
+
+To begin, select the “Run” menu option and under the “Applications” sub-menu select “Push new app to Blueprints”.
+
+A prompt will appear. In this prompt you will be able to select which Applications and the particular version of that app you want to deploy. You will also be presented with an option to deploy the new app version to Blueprints that already have that app or to all Blueprints. By default the former is selected.
+
+To add an application, select an Application from the app list from the left-hand side of the dialog. Once an application is selected a list of versions will be displayed on the right-hand side. Click on the version you want deployed and click the “Add” button.
+
+You can preview the list of apps that will be updated or added to a Blueprint in the “Selected Apps” pane. If you selected the wrong app version, or changed your mind, you can go back and select the remove option with that particular app and version selected.
+
+Once you have finished your selections, click the “OK” button to proceed. The tool will then proceed to alter the Blueprints with the desired selection. Once it has finished you should see a prompt like the one below appear.
+
+This prompt will indicate how many Blueprints were changed and ask if you want to push the new changes to the devices for which those Blueprints apply. There are 3 options to choose from:
+* Apply Immediately
+     * Send a Update Blueprint command
+* Schedule
+     * Schedule the Update Blueprint command to occur at a later date
+* Do Nothing
+     * Don’t apply the update yet.
+
+If you selected the first option the tool will then send out commands to push the updated Blueprint.
+
+If you select the second option, another prompt will appear that will allow you to configure when the command should execute. Note: exiting this prompt will default to the “Do Nothing” action. 
+
+Selecting the first or second option will make the tool display one last prompt indicating the results of the Command creation.
+
 # Set App State for All Apps on Device
 If you have populated the grid, either from fetching the info from the tool or importing it from a CSV file, you can set the state of all applications of the devices listed within the grid. To set the stat of all applications select  “Action -> Set App’s State to…” under the Grid Actions section.
 
