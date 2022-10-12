@@ -328,8 +328,8 @@ Once you have finished your selections, select the “OK” button. A progress d
 
 Once it has finished a dialog should appear indicating the result of the cloning attempt.
 
+# Push New App to Blueprint
 
-#Push New App to Blueprint
 For Users that have access to the Blueprint experience, you may desire to push an application to multiple Blueprints. For example, if you want to roll-out a new update for one of your Enterprise applications. 
 
 Normally, you would have to traverse through each group and modify the Blueprint to update the Blueprint with the new Application Version. However, now you can push a new app version more easily.
