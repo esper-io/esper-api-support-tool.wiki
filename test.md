@@ -1,0 +1,1 @@
+![Add Tenant Prompt](https://drive.google.com/file/d/1Gqivl8QGeusk9B--3LwAYmt_n816y-cr/view?usp=sharing)
