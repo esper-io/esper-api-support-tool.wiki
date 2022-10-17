@@ -1,5 +1,3 @@
-# Tool Support
-
 ##  Where to go for Support
 Please create or add to an issue on our Github page. If needed please attach a screenshot of the error, steps to reproduce the issue, and, if possible, the tool’s logs.
 
