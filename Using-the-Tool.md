@@ -1,7 +1,7 @@
 <html>
 	<body>
 		<!--StartFragment-->
-		<b style="font-weight:normal;" id="docs-internal-guid-39e4b144-7fff-8466-065f-2f0e74e18168">
+		<b style="font-weight:normal;" id="docs-internal-guid-2184af81-7fff-0d1e-42a9-03f95de7f665">
 			<h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;">
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Adding a Tenant</span>
 			</h2>
@@ -1906,6 +1906,24 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&ldquo;Totally Cool Group &rdquo;, &ldquo;All devices&rdquo;</span>
 			</p>
+			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
+				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Obtain a Report of Groups</span>
+			</h3>
+			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To get a CSV file of all Groups associated with the selected Tenant, select the &ldquo;Download CSV of Groups&rdquo; menu option under the &ldquo;Groups&rdquo; submenu under the &ldquo;Run&rdquo; menu. Alternatively, you can use the keyboard shortcut, CTRL + SHIFT + G.</span>
+			</p>
+			<br/>
+			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
+					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:291px;">
+						<img src="https://lh3.googleusercontent.com/c97rEZsWhrGMLZP-cK354K-a4tbYG1EBxOsQrQhyQteh5JdT6Q8jFves3zJHhA8d-DMiRKeEdIR7JD0bMcui_oE6eG7NkZ42gcJuBZXdcl5BGjW1iGWOSvZFTylcnRgCMCqniHjjro43m7dRS8QcqOnN0JypOHaR5EPLery44xSAnhmPZ61kv3mciQ" width="624" height="291" style="margin-left:0px;margin-top:0px;"/>
+					</span>
+				</span>
+			</p>
+			<br/>
+			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">A save file prompt will appear asking where you want to save your Group report. Once the location and file name has been determined the tool will generate the report at that location and a prompt will appear detailing where the report was saved.</span>
+			</p>
 			<br/>
 			<h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;">
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Managing Users</span>
@@ -2096,6 +2114,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To get a CSV file of all User accounts associated with the selected Tenant, select the &ldquo;Get User Report&rdquo; menu option under the &ldquo;Users&rdquo; menu. Alternatively, you can use the keyboard shortcut, CTRL + SHIFT + U.</span>
 			</p>
+			<br/>
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:437px;height:124px;">
@@ -2103,6 +2122,7 @@ Prompt | Template Confirmation Prompt |  
 					</span>
 				</span>
 			</p>
+			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">A save file prompt will appear asking where you want to save your User report. Once the location and file name has been determined the tool will generate the report at that location and a prompt will appear detailing where the report was saved.</span>
 			</p>
