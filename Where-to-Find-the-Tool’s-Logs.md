@@ -1,9 +1,18 @@
-# Windows
+# Tool Support
+
+##  Where to go for Support
+Please create or add to an issue on our Github page. If needed please attach a screenshot of the error, steps to reproduce the issue, and, if possible, the tool’s logs.
+
+Link: [Issues · esper-io/esper-api-support-tool (github.com)](https://github.com/esper-io/esper-api-support-tool/issues)
+
+### Auto-Opt
+If desired you can auto-opt into posting of issues (e.g. exceptions and some select failures) to the GitHub Issue board. You can opt-in by enabling the “Allow Auto-Posting of Issues” Preference.
+## Where to Find the Tool’s Logs
+### Windows
 The Tool’s logs, ApiTool.log, can be found under the EsperApiTool folder in the Roaming App Data directory.
 
-**Path:** C:\Users\<username>\AppData\Roaming\EsperApiTool (OR %APPDATA%/EsperApiTool)
-
-# Mac
+Path: C:\Users\<username>\AppData\Roaming\EsperApiTool (%APPDATA%/EsperApiTool)
+### Mac
 The Esper API Support Tool will attempt to create a directory on the user’s Desktop, called EsperApiTool, where the log file, ApiTool.log, will be located.
 
-**Path:** ~/Desktop/EsperApiTool/
+Path: ~/Desktop/EsperApiTool/
