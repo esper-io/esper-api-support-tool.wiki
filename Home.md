@@ -25,8 +25,7 @@ OS: Mac, Windows
 |[Uploading Device Information](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#uploading-device-information)|
 |[Modifying Aliases and Tags](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#modifying-aliases-and-tags)|
 |[Set App State for All Apps on Device](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#set-app-state-for-all-apps-on-device)|
-|[Move a Devices From an Uploaded Device Information CSV File
-](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#move-a-devices-from-an-uploaded-device-information-csv-file)|
+|[Move a Devices From an Uploaded Device Information CSV File](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#move-a-devices-from-an-uploaded-device-information-csv-file)|
 |[App Installation](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#app-installation)|
 |[App Uninstallation](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#app-uninstallation)|
 |[Applying an Action to Targets](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#applying-an-action-to-targets)|
