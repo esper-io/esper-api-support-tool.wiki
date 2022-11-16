@@ -198,8 +198,9 @@ Grid | Allow Column Resizing | Allow user to resize columns
 Grid | Sync Grid’s Vertical Position | Sync Grid’s vertical scrollbar position. Sync is disabled once sorted.
 Application | Fetch All Installed Applications | Fetch all applications that are installed on the device, including those that are hidden.
 Application | Show Application’s Package Name | Display an Application’s package name (e.g., In the Grids Tag column, or in the Application Input)
-Application | Get Applications for each device | Fetch all applications for every device within a group.Performance may be slower if enabled.
+Application | Get Applications for each device | Fetch all applications for every device within a group. Performance may be slower if enabled.
 Application | Set App State to SHOW before Set Kiosk | Set App State to SHOW before setting the application as a Kiosk app on device.
+Application | Filter App Column | Filter the Application Column to only show particular applications.
 Prompt | Grid Confirmation Prompt |  
 Prompt | Template Confirmation Prompt |  
 
