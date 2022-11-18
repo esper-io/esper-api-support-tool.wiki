@@ -1,7 +1,7 @@
 <html>
 	<body>
 		<!--StartFragment-->
-		<b style="font-weight:normal;" id="docs-internal-guid-2ce43fd3-7fff-9d11-46cb-aa2dd84cb427">
+		<b style="font-weight:normal;" id="docs-internal-guid-ce2ebd7d-7fff-a1e2-5ce2-3bfc1932b2dd">
 			<h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;">
 				<span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Using the Tool</span>
 			</h1>
@@ -39,7 +39,7 @@
 				<ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;">
 					<li dir="ltr" style="list-style-type:circle;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="2">
 						<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-							<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For more information on how to generate an API Key, please see our </span>
+							<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For more information on how to generate an API Key, please see our</span>
 							<a href="https://docs.esper.io/home/console.html#api-key-management" style="text-decoration:none;">
 								<span style="font-size:11pt;font-family:Arial;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">documentation</span>
 							</a>
@@ -55,7 +55,7 @@
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:399px;height:384px;">
-						<img src="https://lh5.googleusercontent.com/FqMDMdnxjDcxPiOgKXlN9PPaGxol7Nvkolm3gPcs0nvODfQ5GOK-jwp56lBqp6lRsAXCk8eYE8s_1JXSkgBalP1EegclzX6G4uLmzKm004g1bzLdHY3hsb7gtH5w8RoQ0hpQxPCXDGX6F2RCqKEp6GkD0WalPqClCp6cB5n_rVjShQuP9YM6CHmC4P7KaQ" width="399" height="384" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/jXX0YFJ-kmyYgYbnEkSfuzc5AR6Eyy5_Cdt3mcEgZ5D7GuDcumwV_g61XU5icWZswRe9JbWO_yHRJCDVH46_-Hq4t7MVZFQznF_41u4Y8Zolp1WkuUDlBk4d6Ndo41CwIrlDphqwjMt04WyGBy0NI0SrT_IsMPCM7pXegqQ8r5ta2OX6UZtXgV-0TKFMmA" width="399" height="384" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -71,7 +71,7 @@
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:397px;height:227px;">
-						<img src="https://lh6.googleusercontent.com/pCPmj5cX67A8qvV59ZQYSHff1w8N0iMJem5yydAlgC3aR3OCUCm3g27PS2aEyv8xRuO9UdiFq0mwUaZU7hOqKjptY2Hdc73uBhleLm1ALVCdIRbaZTCQC8NF5MEtFHi-Qe_6qBittAeBSAN63xpYYyjzk9Wukl0FYLz7W7DWBKLIHzfRzUau9dGUl_x1wA" width="397" height="227" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/Dg3XQ-FIv_lA9XIgtqn8ObHm3KlTj7b4eZcYbCVpk8bpSMXGdVntfdbmreiVKm54K3RQi9FFjtq1lo72WRKHdRI3i86n4ug8ZEDPCGix8ud3VwkxEZmlSLg2XnUEK3b3qsGrnYU9Yy1Tay4ElRKoB0JbcZbO6V9WnZJeil5Ig1rLOmfx-CqDiWArwoG5Gg" width="397" height="227" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -86,7 +86,7 @@
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:390px;height:258px;">
-						<img src="https://lh6.googleusercontent.com/ECx9PDmre9cw0qxvP4pSV7Z7Jr3MBMqSu1IveSn-63_DS7SVt-mUHkZPV-WJPJAJ1OVJANiqRm9E63k-R-aioNjSWmfbH29JuYt8cahHK6p9hMJQ8SkUWZW2gW7X5yoxdZS7Ktc7sFoEbPabYwxZc1amNcFmFzhfwBz5hMCMJRGgz-he6IAABmBuEMZ_Xw" width="390" height="258" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/t4T04SgrXsRU4ryb9IebvYvpwGKqQegmYkcVm5tga2x399Qvx8llzbMW076l_3KpIzGLiYf4P5S8qT_xWIdEfHYYGayRdMTPe89EMcTtoeqr81yJKetRNl9grdNmlo7ebxf1uJ3j7I-2xh1Rr62woCyJzmLx3g33c_hkOfWdiqkd72OFBWqKhBwSm17yZw" width="390" height="258" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -122,7 +122,7 @@
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:344px;height:90px;">
-						<img src="https://lh6.googleusercontent.com/UBmHERlC0rrc9QlTzETEsHVEk45NBoVR8DMFoL5nC-oGMDEO83FEVYn7hhix6P-TOXSFCGRFHeemXSLeZswcDPSmHPPQ7AhAsGh-OvQGg1PBEWeSOU0KSHMNtK_nCXgDBB_YZI-XYkYmeucnst32JoA9PPmd0Et5VQMYhWQl4HSFQmdP-6xDCYo6Z62ruQ" width="344" height="90" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/I8vtHw5tc_R_uE_4p92vJUwcVCx3-Jt7iQanc8706OybPDrmz-ahm34Ch-zEr6xiV9VUm61C8hIaSaQg-liKAqgCXvsS0pYIrZ_wHpyAP1bcqvICSNLP5qMDNK4qaChSThMB6NmSYbT_I_dkmKDERhP3uQS8v_NjKraBNaLV8OEe7jIpILsGNuWM-GfSjA" width="344" height="90" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -165,7 +165,7 @@
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:391px;">
-						<img src="https://lh6.googleusercontent.com/BjZtkMinXQde0-I4IZE9xiIP0WI1CMf4PIZqlT0Ve0RuwArir0Up7x7yKflVcE2oSIi1fs0eZ1Yo_4me1cG9T-tkSNrledwxBqRRLH74cVW1Iw0QiMLHrwhF2iWUimrBH1w8hNzMteSWmA-iqJwIAMmf7ZXPT74bzmUJDfh_6WLiytVpYp3i-0DH-O8BvA" width="624" height="391" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/XhgJd8ECanUXK6oDRevCoXatnPygzflCEclouNoUYTuhPVt41tWfXdrrCx_k6eObFF9L9OxR-pGKKECIVKUjXTUh1Oz7XvB7iMNsy4t_loBRw1flNA1AE3HmtuzTfdLVJEIkiZNikjydfRG8a0tt4KZYKrbyQVxNvUdiRvu-RzM8bLIKZlB35iUwSOogdA" width="624" height="391" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -204,6 +204,7 @@ Application | Show Application’s Package Name | Display an Application’s pac
 Application | Get Applications for each device | Fetch all applications for every device within a group.Performance may be slower if enabled.
 Application | Set App State to SHOW before Set Kiosk | Set App State to SHOW before setting the application as a Kiosk app on device.
 Application | Filter App Column | Filter the Application Column to only show particular applications.
+Schedule | Enable Schedule Report | Generates a report at the specified time (if the tool is open) and again some interval later. If the tool is being used when the scheduled time arrives the report will be delayed until the task is done. The report will be auto saved at the appointed location. Report will generate a report for the whole endpoint.
 Schedule | Report Location | Where the report should be saved.
 Schedule | Save File Format | File type the report should be saved as.
 Schedule | Report Type | The type of report should be generated at the appointed time. Options: Device, Device & Network, App, All
@@ -211,7 +212,7 @@ Schedule | Schedule Interval | Schedule Interval when the report will be regener
 Prompt | Grid Confirmation Prompt |  
 Prompt | Template Confirmation Prompt |  
 
-</div>
+			</div>
 			<br/>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
@@ -277,7 +278,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:375px;height:304px;">
-						<img src="https://lh3.googleusercontent.com/QHSkSlmev5OzwPl5aFVYeUZVWIWTnq4R8j3pwN2eMqL5sR2hSA4scUiQ_Gmf9_wQvzJHCTgHeDv_kCjGG577-angh5KCjlSlhkxgoEadvdUwUziuo4xKrGGV__EUpMM7L1xv0ZBMSj5n2MI3-mkjSLdpIOiSwB9Pcp1S95gGMx3B2442v_ISTo2K8EtZpg" width="375" height="304" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/PehgoseeaF_2bhBXAkoPerK_dL2F44Zyd7PONuXySU_LefFx-pAOfOztwebh0MvR-YRTI2ZOE6XaIvqDG0tT9-N-f0nudlT35hxu3ogAp5zmElSC-t4T5jFAWVittwx0MULY9MpeZ74WW6UtSbNE6YJ4o794_JNBqNLXuu8BmbbsPfmOc9-IBGWxz2R1zw" width="375" height="304" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -287,12 +288,12 @@ Prompt | Template Confirmation Prompt |  
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">If you select the parent and child group, you should not get duplicate device entries in the report.</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Device count is the expected maximum number of devices that are expected to pull information from. Filters like the &quot;Show Disabled Devices&rdquo; Preference may affect the number of devices pulled for the selected group.</span>
 			</p>
 			<br/>
@@ -313,7 +314,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:376px;height:307px;">
-						<img src="https://lh3.googleusercontent.com/vfLP7XWPuVFIncBDn8mmDOFxRGjpWdBJFGcFCev272_L1zvxLntjMq3X_RJz0oE00UeJ_hYx44QTcLIU-75C3llLiSBm4_XQzzM5exn-k24G1S2mbMNhtZo_gnUjMtArtAyPWnctxmpcBdkiOL7fwJUAUEO7wkmDSfrWCYeI2wGbBfl5yOJFC64aPByM-Q" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/-ubMDtMTqabmjlBibAH9fbP5-Maix--U1qa9y-JIXS-jgsK8aKeorJEccgAUDB6I556Um8XzzESF-v33cKvViqN3-imRDEzvvwXlP1jRAD7hTtBiR3qelgr6vp3oIn_5tJSUYjO6Rz-ZgcFle88yFVnA7tuxX8y0Nf9FM7kTSVMWpsqGN7VxknhCVTNPyA" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -344,7 +345,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:361px;height:166px;">
-						<img src="https://lh3.googleusercontent.com/yNw55g_pbTn_g3WXsxY5YjOZmWGTWb1XjusD9dknu6TLMOD-LcbyQnPsKzbrx2y9GGEYwdR9wUJFH5bJRB1T4FwR_sKevBuu86RGsTDcMHQf6-ZvtR2bYm7WoZAxpLjePYB81MIiNPOnwkWoJAyTumLbXDKTvJVOdNXprwmGC39lNctCyI7lze717V-1gA" width="361" height="166" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/RExFtEuGVvk06rcCSmuEbzzx14q33R5uYlx6mh2OuJFeE6QRWhWfnPvaPcyvzq-_KraVc3hksMmFoqytCI9DvmpRZFolLDpu6c5lgf5VaN5_umy5tjdDjKALg2qTlvxj3tDqGHRopqtov8HhcyLfix6dGA8iQ4yHB-i869gEyVCHcVJqFt2vd_7LE9XXfg" width="361" height="166" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -356,7 +357,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:372px;height:366px;">
-						<img src="https://lh5.googleusercontent.com/4GTl9LfsspJOBKfCw86iONHiV4kNo_AVhhwp9SmOJgNEgTtPWHG1BCEjJKNViUqzBTEWmIz_3j8fm3qhzcYLllBs2qcyS-1Xt8CHurBW3Nxwry6-PiOUYDcKMC4KpUy8LLk8j8zLKeynwsz2JkpErE3OEuk_jjWdBYXg7_YEDiHIxuuvcCPCMLTRDT7a6g" width="372" height="366" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/qSfNgtYzCq8W9jX1RxYYp18Yl14Vb-1Xk8IhH8FsXu5_yz7AwbJ-kB0Su5O65e1Jbe-Ak7zL-n7qvHEiw_8rfpI4lNufsGi-VmscVO7Tfn4_RcGL05RAAojFmAW0Hm_McsLXibiO09U2MMjclOipSTPesz1GYHlT2qPNh45cHCqty9qG8_xBdvuJxSid_w" width="372" height="366" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -376,7 +377,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:401px;height:228px;">
-						<img src="https://lh3.googleusercontent.com/Oaijle4Gw7eBPG3vDrAFUUGrYQuaGRIE9YdnDAFvrO2KFUnKFqhLeK-j8-WDvDy2gXykBsMDL3NFLG-dV3qfUQsP1l9xLBrym4FkEgt72uDU8_mNLULrljFPJBuxe_e4ELTakBBtBKJ5ZJGsHn6Va8tSmHZd5tONHg9UQoDr5o_xe8mn4fBiS5XeWrSLIw" width="401" height="228" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/bzwm8Z5vwSCnJxHl9L8XzTBm7bNQkVEWjDZzJ7RHos1YDBlC7GvvlPHqssYL1ZHzkhe9rU8DZGfWg_kgyxvV3Jpmb3anWrEPSLEsuKVTqeUHDAmbFtpKxaDv8CcRuTgPUbY0b7Lx1M6IIvZMWtP6kvkmCrZOAFb0en0j-LXQUArw67JexeQ2dzfJlvK-gQ" width="401" height="228" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -392,7 +393,7 @@ Prompt | Template Confirmation Prompt |  
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:12pt;font-family:Roboto,sans-serif;color:#404040;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Microsoft Excel Open XML Spreadsheet </span>
+						<span style="font-size:12pt;font-family:Roboto,sans-serif;color:#404040;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Microsoft Excel Open XML Spreadsheet</span>
 						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">(XLXS)</span>
 					</p>
 				</li>
@@ -479,7 +480,7 @@ Prompt | Template Confirmation Prompt |  
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
 						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Uninstall Selected App</span>
 						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-							<span class="Apple-tab-span" style="white-space:pre;">	</span>
+							<span class="Apple-tab-span" style="white-space:pre;"/>
 						</span>
 					</p>
 				</li>
@@ -511,7 +512,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:402px;height:228px;">
-						<img src="https://lh5.googleusercontent.com/IqZjCMzeTmMwzagBoWQveUocvWxswJXr8K7L9B7bJ7cXXPm5LZUDqTrgS9oV8q23AdYI9GwD8m4fHihLibZL-zdmw46SA7KWYyJtff14yrf_GdY4IttPmXkeWo4rXgp7D2rSYQ_QmMYB5w8MvsLFCxj9lMIhnzbqMdFIZa0URWiA3aibldoxocWD3YNr-A" width="402" height="228" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/x5H8CQ1MoWB2HWV_utU8gH7vci04tuZ08FXKjmg50wdAiSTfKa0to6kYOrAhdUL0fruHr5Vq1u74vvi-_GN7wCuAZ5iJMfq0HNbEB91jg3xVDGAl22fNb99-MVEmqKRyr0QnQI_kn_DbHbgVQuFoFLZ_YGe53DsXwd5uqnBFxc-FpCI_EwUSeLzorwD3EQ" width="402" height="228" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -527,7 +528,7 @@ Prompt | Template Confirmation Prompt |  
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Modifying an alias will only be applied when the device is in an online state. If it is offline a command will be issued, for next time it comes online unless the command(s) expires beforehand.</span>
 			</p>
 			<br/>
@@ -622,7 +623,7 @@ Prompt | Template Confirmation Prompt |  
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:445px;height:127px;">
-						<img src="https://lh4.googleusercontent.com/qvOmBj6gjohFFTF6MQJhRdxdu5PF-Clhb3WPh8XOlCruKCCA_5nigYWBVJ1Vc4E5_HFZe7Y_eHNE09z1tbORswRVjJNTuwj3nYn_GO-hz_FMpouVE-6hCNLZHDSDHDZc9TYG5t3VTA5aEhJo_MgSpgw81p946UuMYNe_VkUoJo8hgebbJceT3QIb2pTSMg" width="445" height="127" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/KYh4NGSIcT0-4_4TQoQBtZt2Lz3_xaSKVOeDabWe_W6-9Hs2SVOu3Gb_JNuagWlbjMKpoOL8fOHxCSV-FiXYLqzm9w2-qnK3n7TP868l8ZqHMHHYfXE1b5niK-MKRPfkaIYswctZwJzOr5LsqXqjx_HAhjl06wbHHu1evTkmXAanD7NqShSNhpXMXXW13A" width="445" height="127" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -638,7 +639,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:384px;height:192px;">
-						<img src="https://lh4.googleusercontent.com/6Gvr9XWjcCYh_wPbNAZ7dFlWvBUeUJeoVWYi0TwE2WbnLDUyHFUtGC91p76ND-1gBJ49iCL0kg15oLSRpjJa-_GJtT4sXbaIdzy-zXRoqBx-OPxCxJWC3RpUC3TCTDjleVHDe2z80Nqii3oUej9xPJDMzUlr2jzp43ZGNEi4GAyoC2AcnlhUGPRiZWWRaA" width="384" height="192" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/EnaSsr-L8Eq3XKY7VUrc5RWfDpf1Em9hLpYIxQtjQNx18rjbj1OOx452IB6ibHc6Q6Vu6EBO2pC_1sjbX0Y8wIavrlKt7Tow3xKNer5MQ9DlqmhoOO9brHJVBM7mqxiE0p_FnzPd_aYk8se0gPxqVRNKdQWq87no67IYYeDWq9jMBZJg2VpW-5aK5S3ryg" width="384" height="192" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -671,7 +672,7 @@ Prompt | Template Confirmation Prompt |  
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:368px;height:378px;">
-						<img src="https://lh5.googleusercontent.com/H--_rY9SxYZBzJ-TZMvYZCja5dvte9AJPEivYnPrt65fj_0rFF-SabFs_6KCU9JUCk-MKVyXSKfO0uucrRhWsjN2ZM7rNamWrbIpOHG1t31bveCtY1U5uALL05SCdDBDS4HarPBgO-WqCpOi0mWCXztwZp4x6TcJKBcdmO77tZl8ttkEPRIX9NibyMPW9g" width="368" height="378" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/2mNDyHDkpGmsMa7N3WZaDjG-h8G4u4cOk5Gr45XQS7aJDD7b6Fudl4TXFMUJTvXEj6vweF_rXMCfA4710XADy0TMwq9Kj5YgG_s2SqUj6NXBsWeYYejVEjP4gkzHpJSntEpMWCDeUNl5PY6yCP-78VTBZcmmaHs7IvbxfUMbjMM3z7uZ0gWCTs6LYkUbYQ" width="368" height="378" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -721,7 +722,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:371px;height:429px;">
-						<img src="https://lh3.googleusercontent.com/JvU3CLcVU9aFxnTzrfnvMr43phnjUN6eWZRsq3hM2pkgXV9KbKENhI8p0cAb3gCh4rIBlseUGk_WgZI57MsvsEXsvJ-FYIXVdkKkqkHdEwe-tegaES9eJd0DMMoKBO5ir5L6EKL1ueOuic4Vy1nwkHJMKWKqmrWS3BkdhjWmXXfcntic4V8RCRxSSxDl2w" width="371" height="429" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/4ZsVTJgQK57BV809qNr2KqgXXNYpRE9BI0IFo7VJU7kYFYva9z1eOpoPICRETjiLc_aLTBcsHOu-GVPlhbGAXwzNX_FLPSjRt7wWtqbZcyHxj0Ku9uSrEr2LdzS75b_WWviXImtAY2oDrpiCBbXiXvNeCcYbBMwyqN8fG7bwDmKhi6tlUGu3iAZXfP9Mjg" width="371" height="429" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -732,7 +733,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:376px;height:307px;">
-						<img src="https://lh3.googleusercontent.com/_bakkw103Lyd2a84iv9B80EAEUwuVvDaijaEUBhbHwxokA2RQRoni6cawIMm_h5pBgM6LYfukY37JSRMtGuDj0nUq-eKaPDNWDVBJK5wvfiIw42qp4U87XkMHUjmMZc5Fjy_k5Zh5GL_nj00cYNPSqDIm-Db3PBQSwWal_25SIwaoAFqV_PLcCelsL6DDw" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/G8dj1rlvFlizSESKMh1H2IK4k_IhBGYjrARxFx0vZmh7OeBABUbLNBlRjNJd6P0z__3wRTI5h4_VzSmzWVdR59aSGD0pSsu-liWT4NK33GBnNt1IzzA7PW1u-m9F9a9pZkrvG2A-nMfCU7JkQkOgMNP0zRud6nRaZPPguktDDUeinN0XvzTQxDpzjxKg7A" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -743,7 +744,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:343px;">
-						<img src="https://lh4.googleusercontent.com/TK9NaPGXY9g5Wn3yWGBE9lOR5ebNuE_TOQ-jbGyTc99hw4rHpGdFsiYxX-EpPL5m4j-b3O8YDKYH5d5nKR-Ho3ChzbQNTEHtRnAIGiBSLz_7X--tvbU9t6w2IQON5jGl1pt-uR-SLGEIRU3aldHVFGRZpbR6kQfyb2wu8nVBhc10XhF4ytTKHaRgEY9KEg" width="624" height="343" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/xWqlNDA8Z7Q46BqLQ-hrpxGppd-MsW0R6jqdT1cXauHEf4AaEK4tVm1XGjWwMWTUA21D1Zx0bWluwGqxgS7pzUoK_qBtGVU6ts9lWXxpR0P1AIdzwgMZBbLPtqC-HtWwXdTtVRyTUYG9UyUmL0T_CLS1qElaC3J66BJW1wbnzxd0-qFInu4luaG2ghwTSg" width="624" height="343" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -765,7 +766,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:371px;height:424px;">
-						<img src="https://lh6.googleusercontent.com/4QXz2xnZBIDRFci-lpb5aDBX7YjDwZMmTm_SGw8TeABcWQ7iJ8n2YPA09OQa_-yc9dZbCZepxHbfY9vL3daSam_aijBNGICIHYh3gXVTAs0ruRDiOVDG4R8u9CZKLMffKA-ThZM45PKxXxZu1-Dii0iej_yp6IesTiWUBdp79a9NA7aVBUZEhqk2xUXeZA" width="371" height="424" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/KKedzzfAeI-TKStvAi75_2ul42Tdnb9Kflp0y8cOPLqbKJJLyVQtbeC7vJk5czFOOaLTW1cxpUAbtydx4RZ4O6KEoXpiXvg7nxjhxPyMPgULxFCbIAJhuUEuh9P9cPQMtm3dTQRfkWeVsIz3Sv4nR4KSOBfw-jQ8XjjH8gI3J0RO8lNBJM4IJ6emkvKiWA" width="371" height="424" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -776,7 +777,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:376px;height:307px;">
-						<img src="https://lh3.googleusercontent.com/_bakkw103Lyd2a84iv9B80EAEUwuVvDaijaEUBhbHwxokA2RQRoni6cawIMm_h5pBgM6LYfukY37JSRMtGuDj0nUq-eKaPDNWDVBJK5wvfiIw42qp4U87XkMHUjmMZc5Fjy_k5Zh5GL_nj00cYNPSqDIm-Db3PBQSwWal_25SIwaoAFqV_PLcCelsL6DDw" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/G8dj1rlvFlizSESKMh1H2IK4k_IhBGYjrARxFx0vZmh7OeBABUbLNBlRjNJd6P0z__3wRTI5h4_VzSmzWVdR59aSGD0pSsu-liWT4NK33GBnNt1IzzA7PW1u-m9F9a9pZkrvG2A-nMfCU7JkQkOgMNP0zRud6nRaZPPguktDDUeinN0XvzTQxDpzjxKg7A" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -788,7 +789,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:481px;height:367px;">
-						<img src="https://lh4.googleusercontent.com/G1i8QYd9dPuA2Txlc1gxu92F-VF15_Fxa1KpUpsobubVbDSkZjLPvkvAVzTNI3g_h5b7m39L4F7zn6UG--Jgaz-7PfLyUI91MJQbIWqWpn_qnXMdLkj9zRoyQKig2Fz3dcT-_6VjkWYETs2i11PLD-X6dKIaubf9FBebsE8jQT1NdRtezQ7FwomJtDl4wQ" width="481" height="367" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/z5zGZ2FHoKYlj9qM9i0hAh_cAUQ9HQfl7JILIpJKwAHx6F8Hew3DhiWe-7_IqGYksunm17k584PG3YMtuyh2GG77sNzxLVWyYtvmFvikhg96C25aXLVIpg_5gR9Gp-QPgd7G2UoHi_5rwkRIv-OpCM1ylZjhMFIBHGEq_GvsjUJjVV7rZ7iGiFQh6A41rw" width="481" height="367" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -832,7 +833,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:371px;height:216px;">
-						<img src="https://lh5.googleusercontent.com/wZGNl6R7l-EZ8Ho3IGJn_7d7J9jxDm7Om3gB9RfUkrObr130JesGr_qYinCFkGb-zVw77LA0RSBueewCdK_fYCHcYXahUEH8hyrUlOblJDysd3SbZJKz86wR-IqoOHFE1MuCR1x77dE756AN1jXhs6xwNbzO-5SZU0pdaiurOj9ZMSfM77e7lalqOgNGxA" width="371" height="216" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/V9-btFafmf5lD8PmMlOS4i3n-1tkdKyY9euvQSZ3y1STRH8fMt4qeAVEwhofVP0o1SUsmfJarl5HQAvrzcXotX5LpWtZBOaMjdf05LomwiE9IR7a7894bTsh0rovjTTXuA7W6Va4k4QhCMK1w8PGpt93AGBPs0974JQQ0JvEDAqtXwRqXqaTfFIfOULnCA" width="371" height="216" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -852,7 +853,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:233px;height:227px;">
-						<img src="https://lh5.googleusercontent.com/yPtWsosSaL8x2_m-YDjLUiwnZmRv96QymI1lenk11TwGf6F4U-OSKt0V2QWBAziII23fKYD2LxrGAgtefgjj305jC88Uk3z3m7Ioo47E3J-Y3ionIqN-aPampWjnY7RrJUr3TD-wd3oq-RGrfzdUinLoBe0twqLHA9yGlWvQ4KGboLqYgqerlWuAscKi6A" width="233" height="227" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/bRjaEyu7QsnyzDKKhn3AdfS2v_vdWBzC4-G6gMaekezAD3dzqas4cvsvjSxNZF5VBTaMZUphv8mUIIYIW9yEqWcZFVPyneOhjdXMrVNzEN_V76he8lPINE8z_n_EV9MbVe2n7jkBM4A60eZ859fJfKJVYgFICRRF3TpL2B758Kh6g-TUj5qlrr50Dwi64g" width="233" height="227" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -886,7 +887,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:370px;height:234px;">
-						<img src="https://lh3.googleusercontent.com/xTXU6x5hVcVDJkY-TfqvxKs0bR_1vyL_smkdmAokbRtuwdoyDKagf5flDI9F_jWpxBvUZZuggyij77ZTXg-jdjTceNWacaBNS8IBqWPMVdnr9URWPs6hXuoJiMksz0yZQg8cTfSH5gj3solLUqrsd7QgYMHvxlsIWDC6a-l0ricdS8H7Ao3AS4E8woVVAQ" width="370" height="234" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/gHGdoekQ4YwSfFyssRcdL7zRfvrYfSsC4CPrA4qy9fMfjH8OqOv7a4_SPUZkY2eveal9sgXAHsFFOI-DdFRZaA2mm3-hvHLsJ6iUaCFdRMqqUI4TUGXfzc_-I0en-gREtdDlXRiiPSxmMYAmq-uFGxJV8wKYLXWBylCcxffmHHcWMgS9n8ZMnd_xLENPNA" width="370" height="234" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -924,7 +925,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:370px;height:253px;">
-						<img src="https://lh6.googleusercontent.com/H7WHyymQ1rsqRXhti8uaFM7fYjcbwjjhWNSUR4tq_vdAm8nbYCkcJKYZ-SE6E4eamZ5INSE7wnboDtk9fKfc2uH2uxR9h5JJC6b8z1R3tz4W7v6-9YLIQ2fr6Ekrub-yo1PvXtaeUVqor2pSboSyBrMPXTvB3qMi4tYeZCegAqfPzutiIx_lQOVtPMQAfA" width="370" height="253" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/F5hIyn6FFfEOhPLyEsmtiYTL8k00A8vBlJEYmP1qZysRUw6UQFDJ57RuhIZO9PJZT_qyXE6XCDepXghCzYOzTcjSj8kbR6kb-8vBmohRH324DO8ewN2Fyy1aHrcY76RQ4RiAnAziP3y6gKnTWAYSzBynrPz6zTc7Gy0tJp5-MfJXwDzmt0iUX55ydUsPhg" width="370" height="253" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -936,7 +937,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:237px;height:230px;">
-						<img src="https://lh5.googleusercontent.com/6k48rF4atCLxEfwzUM8dD9UesVRpssdMgZgv0PbLC7rCyMT7mDFF4EEX0Z02tXVF__bTkUskPw49GC40Ypn2u-jV3sCA-cN-Id5NCVai9VHvvCK2ZsfkuqE4vQnfkBXKU17tU_yeIiOCzWaj3uErUi3ZialjhjcAmhfQ2EwSLfyocszBj6NlJL2B9NPSvg" width="237" height="230" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/QVYSmDNbQhrb9LPpSMzMUM4_y2L9mEF0OFF-LQAIR0FUWil67VpM5aIbVebhdoTHqt9GLh5KZWA3XNuVwE5BmG2bhoEwayq4goxTVhoF4Jfza0qqiSwThnYhdgAJ7rWh9_zxB-BkaxGpgj_AtJIvc0R6rPHyZZHCsL7Bx1o_5UqvgaPKgrKf42ikDEqTIQ" width="237" height="230" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
@@ -960,7 +961,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:362px;height:270px;">
-						<img src="https://lh6.googleusercontent.com/RJgqt9eC3x4Us3eOzU59rB7Z5TNunNvrDkdf7CdIGurer11bNyDoaVr3_gnBhruIzXdPaJDr__xjwkAXII27UdVJ_WsQpSKWXIa1rC-inA4wQXKkUJRLquiJS2x31mbVv30s75cSuTS3cc__p2GESIXNnFnRZaK9vJhSJl_O7VzOdlv2R4vcCnFJqO0s3Q" width="362" height="270" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/BD57MK--VgpJC6_esoSe8onE8eJL9yyhkkkXY6qss-I3HoKiVsIc1jrEwPQCXRs12NS93yI88mcmLPWa8PdhwaXoPKEDlbiFwWCVsXe8-HpyD0iglZghNnwweOwOOWQMrfRnR0SSVNu8dFcvxUt5ViWG0zgW0SHBp6-OLfXkTr1DicQEcgp3pBNu51S3ng" width="362" height="270" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -972,7 +973,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:483px;height:367px;">
-						<img src="https://lh3.googleusercontent.com/c1_Il3Pr2nfSg2gwJuDu7v-Pmv7i0QokG1xlQuKjWMrCc-HbXBJvUw1Fw-04IDOJi62nJnKCDkU32vxerwO55az6tM_4CBDBJ7wYGat-0PR6XAw3gXnsuDv93jUsClwGztixCgvJhtbz8nJEML-QJ025rVs33mOAw00JAo664-njBTChtqX_Vf-cgGg_Aw" width="483" height="367" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/kHaQroewJcwqHr4uegefDbQ1cF8mMmi1a_yZFL6ac2FqwkJFpryedwHAbFqjP5fLNevTC4NA2EWR6MImLzTPuMRhfWYAppKG-8rcSh4-IvR88KxWbjvaL-pHbu0inL5n5K5sQQp7f0hmr1VkOXfrkKiCA8LjhCE1T-_DXXOO_6STiAOkIkvZzMDuQmx4ww" width="483" height="367" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -986,7 +987,7 @@ Prompt | Template Confirmation Prompt |  
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:481px;height:369px;">
-						<img src="https://lh3.googleusercontent.com/x_QU_a-bVumYnOWmCucZ8eOkpZdqoHEsIdtOPInxVu3NAOENlgvfNohJOoxaghFg_teJdmX78cbIdtZ0ssiB8jQlIOBuKRbb6gH5RSvUwBVgkLfvBB-pMA6QuLZpCCNwIeorvXPW5PHACcjMZHOKnS8FstWFnxiJvtEUveku3sk-1zhxbBP02YYI7akOrQ" width="481" height="369" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/Z58wX9j573JZq7UY7RGm3pPfHyvob6jbJZvxsP5PBnXR8NQjLedx8Ep_U2HOjazeabimpVSXD-NdAO70UMzUZeDK9356IdrgMzNqaHYFu1AsQI84IO9TRAbhnyjYPxvVIlVw7HKL2ymBMQ-CSlCxjPuZTwGvFSgsCZBnUy1WszD_ILZjFp2-HJhKFqDG7A" width="481" height="369" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -997,7 +998,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:471px;height:384px;">
-						<img src="https://lh6.googleusercontent.com/nQ2JZLM5bFKgkptRVzJSRTQJfNEuKW4dRPc-6nleSyHPty_3cPViDqxAI26KP9EAIzCMNvm0pPU5RAjpMg-qkzRXWy5Xqz886fr4_vNe3B3VGlpncfZf92fu9XLsxZTiu5BqVOKj_Bu0gLQ512lb-Y_V-ttFjwU4T9wC3G5rUpToSkYQ0JBc5sNv4-kZRA" width="471" height="384" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/8dIjVETnMGpZhHCd1rPA3y3_FwCThSSX44pJckURPIeGqYebwaTOeFcwx0q4zjqH603w61HCjx1lF6AXwi44_ZJnsapUwiFKjSHt-D5aEQJLYKTuhJzQBocuMc7ZnLgzjDIKYjs_3LqhW55oZD_SUjXx9vvPunoYAXZ0K2NxQi4jOcgBkx1jcEqSLovw3Q" width="471" height="384" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1015,7 +1016,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:384px;height:308px;">
-						<img src="https://lh6.googleusercontent.com/0MMiyMQvx48Rxc65YBOncnWBPBQUGc3Bg3_zNMoUoi6aa9zP21fs2T9Ev6SNt6eXRiO5oXt5bZkcC0HIBM43AjSHcXY64EaN7GLJTSHqzQgYiXeNTHs1_83dCcqtkTDh_u_QcRwCQIuXME3c9E6wYuL4rbH0ZLJQ0Ve8NRBFTthT2tMIiYERsqakhnyXPQ" width="384" height="308" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/ozX3CnaJZLILS5HvC1kCVFflBcgQa3mrOZ-OOZ3EVb3oUbSmWKrnh09vbYzo2p-IZSpjEDlTfv0rml0G0cVzqZ36AXeorBJqvMOmE5ymrCMikurSUXAvEGnWo6rHvBi1NV1OenQM_8LC172wZu91fPTpNLvKfy4l991fPdnawzKRPojECBkFB4Cudy1CvA" width="384" height="308" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1025,7 +1026,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:409px;">
-						<img src="https://lh6.googleusercontent.com/ApQdEr94wdrYA_t2Bqcvn5AvuCL-vPtP0WwLIi5d0nxiGnbWD7On5X5V-tUrdnhNFiRAL098BS7AAXWs8CB7yAVFLE9CWXZA1WQsfa3Zuwu__kqAf-Lz2Tc8qwBrzZRniRQF_mOT6OxaAwiBuSKaKxwNJ3mEoMYhokx5kr8odESToSh187MkgYHndEYrYg" width="624" height="409" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/L4c8bmjEGQTt2GGa8g_Dbec-Ew5gA0xizlWcx-iEkRA9nuA_ptYQcQ-M7XOq8W06NDkddwZNaQWrU8OaIpEPkaiNeyvweL3-oebYZwQxWZ59Ei08-pNIU524OPANNk1jL1gG6OV8MgydMdGSIv0GY5iZnxcDClJVAxUGGPVn24OzpKroWlld6ZxeTqPXcw" width="624" height="409" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1101,7 +1102,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:446px;height:269px;">
-						<img src="https://lh4.googleusercontent.com/XS7ADib81gAzUXY9gSrUTWg5OjqGG1TatMkp-12Qpp1WpgUrqfHxxwM1RANDhVV_d91htsZvoBGhinT7NjQzzO2uEKh3OgWpVeDsdjtbXgtuxHlu-lbw0r3cdzi9RP6GP0wHi07cnPQxmN8PmtCRRbg6YC38rJSbDrhwOXXKvCP17VHylmRFhUTcLgxvPw" width="446" height="269" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/AZCOa0dPWo18YvUPBigg8-VR9upGOdr86nSOWVLWp5GqhWVUxM-o2wW3JJpiuxUWiQANEe2uv4kk0KXdrM7bCauwSq-Ayv8bLd25MK8LQuUIUahAtz0xKUcxfBS7hQh12zt3OglZmEZt_9cUZQyQGSWzrFNfXYXyMj3pTPJOkZAAN5t0vG8NrtzIWjLyLA" width="446" height="269" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1134,175 +1135,175 @@ Prompt | Template Confirmation Prompt |  
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;managedAppConfigurations&quot;: {</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;com.android.chrome&quot;: {</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;URLBlacklist&quot;: [</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;https://www.omegle.com/&quot;,</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;Facebook.com&quot;,</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;instagram.com&quot;</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">],</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;URLWhitelist&quot;: [</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;*&quot;</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">],</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;IncognitoModeAvailability&quot;: &quot;1&quot;,</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;ForceGoogleSafeSearch&quot;: &quot;true&quot;,</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;HomepageLocation&quot;: &quot;https://esper.io&quot;</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">}</span>
 			</p>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;">	</span>
+					<span class="Apple-tab-span" style="white-space:pre;"/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">}</span>
 			</p>
@@ -1352,7 +1353,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:416px;">
-						<img src="https://lh6.googleusercontent.com/nVYWz7JdrKyTrzpJGM24EsmrfC2z9_cvE4mplGvtg2bVSB_vA45v0Tqi0kdkLuTjp38Uke31S5pv-veVeYXxoZibzYDLEC1PGn7MKKrJ7estJj0HVAdyEw6aD2uBZ1-gdbTsaT_kOJkhcSciRIkw-I_pcBxR0-EX9D0gOYcpMAwidYFQnJdPN-kJzeFygQ" width="624" height="416" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/MVm2VvlqM9MZmkV0RSOlWaOCkb-0gqfP8sIZwPlfoho1497K4CQ_2E_APh0dGVD3Zwijkc8eqr_enoeCo4yHAye-Cv1Q9U1x55z-1hczpcUPT5OS4991oX-0ron6Ey1EkcreK8BXA1p9RwS3Rv0KsnL_XVaD2SUwhb34m_spwv3z8utN1gCjUx76SdnyYA" width="624" height="416" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1372,7 +1373,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:368px;height:317px;">
-						<img src="https://lh6.googleusercontent.com/efy6Y9mvcgs7kCX3dcs1Pa-8UAPCjTaqeBd_yPc4ab6f2qhYZyXnGyD24IWR-QSXsE0zUfZ_7P_-qBpnzG8mvfJuWnRetr2OYWc1-6VPfP6jhsrtbabLiOVCw4gGNWwvon55u39tul0I2N72mqdPJbBxM7CBBZEn0t7y7zP50qoeBf1mVhhdG9H-47_LmA" width="368" height="317" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/OjFEtVRA5oaS4iYIDapgGSW0GpjF2qCsIH-MrTAIhzJllBxiJ2zESc0yduhryUW7yHBwUi1LhhMHacLFyEYl3wPhvcSYEv7VijPKKu-zkW_NeXpbeJHlSVuQLtI9ZXDUt5aHkeZMO4gOgbQxxwoW1oEWDwvKI5RFcaPTXVp8Ln6-pglKqDZhY4MiG1JmPg" width="368" height="317" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1384,7 +1385,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:376px;height:307px;">
-						<img src="https://lh3.googleusercontent.com/_bakkw103Lyd2a84iv9B80EAEUwuVvDaijaEUBhbHwxokA2RQRoni6cawIMm_h5pBgM6LYfukY37JSRMtGuDj0nUq-eKaPDNWDVBJK5wvfiIw42qp4U87XkMHUjmMZc5Fjy_k5Zh5GL_nj00cYNPSqDIm-Db3PBQSwWal_25SIwaoAFqV_PLcCelsL6DDw" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/G8dj1rlvFlizSESKMh1H2IK4k_IhBGYjrARxFx0vZmh7OeBABUbLNBlRjNJd6P0z__3wRTI5h4_VzSmzWVdR59aSGD0pSsu-liWT4NK33GBnNt1IzzA7PW1u-m9F9a9pZkrvG2A-nMfCU7JkQkOgMNP0zRud6nRaZPPguktDDUeinN0XvzTQxDpzjxKg7A" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1412,7 +1413,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:395px;">
-						<img src="https://lh5.googleusercontent.com/_QDHeAz8ArRVlInsO5N0C5aQnsWZFNcy8Fx6cgMWUdrFv--FtI8k0g4XlsjGjhVVMR3QSYxoz5_Hbz7Ll3rYisGU-KJWZersO6q-C5CcDfhq91GBwye5Fc6CvTQ_JwY_M0AR6cXBg6E3BtBE0yf_ImzcfAHMdikC_zWurpC_xyqoFnvYnsgB4qZRTOC4AQ" width="624" height="395" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/Oc58KpE08lVzzvae6cU0q_HafA9UQY1lFW0swpOKOJOdkSCw0KUQv2wcSzU1V3NEvzbpDYaMvMaNZ0gUtrpWCKQsA4IWTypDfYqZMKzZJFsb-B9xf0kTkVN05CjHX-q4B3sKKjG1s4DSKK91vTORznHX3u96523DOK345jrSwXCfKYuLwD2S4XPzoP3BXw" width="624" height="395" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1432,7 +1433,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:371px;height:312px;">
-						<img src="https://lh6.googleusercontent.com/Yg2JsbNafAHBw0o1SbqAP62KfrNWblAAGKKjK5FxKPL3EHoqVR72K51NPLnUzPrIpvdVwEEYUbkTh_05MZAIaX3xJTGa1-AV6Q2beksNEUR8rRNr_sOQ1guT4ixbKjV1czWi8pC7rKdF5PakfeIqcnq3F6L4G2UYCrQPTXcJfoq_g-wtFfqNMrx8pBi0wg" width="371" height="312" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/K33Fkv7OKI31I6-4Jaaoxw3U4AuMta_Wqtz3Z1Nrhs9gxiM7m5Iegsj8WN4LaClSVbcBNPP1ye50orBOE17px9atvBkpdCYMeW_4Y2pe36jH_Gn9a6Dc1nLV1yZSkJ6RxqLTgEFMIdocoCDpXd3Fk3LoT3E5fksInScqX4qCLHXRp8fsalSExWSryOC7Rw" width="371" height="312" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1444,7 +1445,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:376px;height:307px;">
-						<img src="https://lh3.googleusercontent.com/_bakkw103Lyd2a84iv9B80EAEUwuVvDaijaEUBhbHwxokA2RQRoni6cawIMm_h5pBgM6LYfukY37JSRMtGuDj0nUq-eKaPDNWDVBJK5wvfiIw42qp4U87XkMHUjmMZc5Fjy_k5Zh5GL_nj00cYNPSqDIm-Db3PBQSwWal_25SIwaoAFqV_PLcCelsL6DDw" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/G8dj1rlvFlizSESKMh1H2IK4k_IhBGYjrARxFx0vZmh7OeBABUbLNBlRjNJd6P0z__3wRTI5h4_VzSmzWVdR59aSGD0pSsu-liWT4NK33GBnNt1IzzA7PW1u-m9F9a9pZkrvG2A-nMfCU7JkQkOgMNP0zRud6nRaZPPguktDDUeinN0XvzTQxDpzjxKg7A" width="376" height="307" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1474,7 +1475,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:386px;height:196px;">
-						<img src="https://lh3.googleusercontent.com/jqxzoliDg3WJ06AR7b6Q8Tx74oOZ65urmH3njSElJxPqa7NzhzIBAH_oQY2a_VwAHRTR7E14jFRMfL2aFAbA-cjqX3MqNEZZfg00jFPVAyoSwNUrVpAObc-rV3Qb94b_VP5Vctv8QI0y-m29VXryu1qW6Mu8sdOkORLUEkiKlrnl-nzYcw9cRSnjhRrIPw" width="386" height="196" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/K7wQq140MqDTyOn2yXzt2CXmLbFAxq9Vvb4RJwfRePcoYR3b7msa8Tc2iVD2QUdzPnk7xkC-DVaCtasTKKnN16J3_mhpE1-H8G1L2zAAoDc9sOp5aRuY_k8kE2lPaV9BahfinlqHKmggBVBKXyhyHLyPYn0cgPSM1Q4i1iHPtk5UDxrQQ0BJmc-x4Z_oZg" width="386" height="196" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1485,7 +1486,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:609px;height:617px;">
-						<img src="https://lh6.googleusercontent.com/RJlSmOBOzjnovuB6c9NMrl7NV_CFUWjoobVQEcsJMnLvBZjvbJ1WIfcWt7oHRGsva6A0INQaJMrBP972n3ZwtZ4Ks-tBRNTugvUfjnTpRPop1MN2m4IMzfyVRlp92tKBBh1bTlw7myus4BO_Ckqx9FsINU3Grr4G_sE6MMZw8DoP2UXDRO4aC-alhuGr5A" width="609" height="617" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/RculXW2dtmiHFmEpuZDLESKVrhWmmh8NeEp9fgRdnqJbIEmC7j8iuLnX0SFc__tcAh2pi1Y0fskNDKgSj2NYBKTIeFr0MQMQxoBbxXMRQwONm4T2P1FfZx3c-JwCtmOIPGE_9MTf7PHpdWbABxJkjdeqNUvX9xtso7eoD38-SyoWbYbXknx72oWfThK-xQ" width="609" height="617" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1506,7 +1507,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:300px;height:109px;">
-						<img src="https://lh3.googleusercontent.com/ifL_geKmyk1B3Sp89Hnt4V13H53T0ZyKrSDzM4BMfnviIs0cexwUnBL_Qfk6318XMs-_q14OkuiSGT_nhUlKTrL8pWTBOObSTYUpS2r3OfEeM2rMubzZkaY16EzWMmjRppqNOEmM0oQ79FvAbCnYWtM6YCf0_EvZeqgmHGmVd0TkBufdQPwmcoqHxKouoQ" width="300" height="109" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/kun5uIn6JZGa1n8RkyEf17KHfHn7xzBgoVt4TT8-IwzuVVROxhvyBR3oRZuJy9nD5SWUvj0_yaojI_AK9bx_HspjYNr3xeyvzafUO0tO5ZTt0oSWINvrsuU5B3so4UmZbvwMsdZLfs1uYkWAM8_krCI-Nj1pT55o7fAdNkmIepv8eFrP0UDHyIlC9vwcQg" width="300" height="109" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1518,7 +1519,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:380px;">
-						<img src="https://lh4.googleusercontent.com/Iq1YDFEWE1_y3eaVoln_ouNDnVROvljmjXZhveG6RpXKAjcD6dZQ7aoTxx0x7DbCtL6LZH1-jbEUw1X-PsXJPih_Ss8YmnhfVJ2nlbXJG38YSE1nqEaMPSuMMlBiyo9PTRR0Pj5ty6FkYa6uQP2ERpJ6L7i7bVHvGJkSMKU0T30H5elLKDI7FnJc119lOw" width="624" height="380" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/8DSWcB_tEmefYdTSd1LOszx7tYlE_3vpk43vapwCPziIGimQT6q1Z3r4_VyPy0EEaufU1q2y9PYypHklXYYcWOYoqDXp-WDFldcO4c8wX5BH-bA2rY5DgnPRQ1J2RIxm2mMhLJC3SYZRcD45XF4C7ex_zKB8wFx995uHJHTef6u6HH6Jxno1gPcwL2z2_g" width="624" height="380" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1557,7 +1558,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:287px;">
-						<img src="https://lh3.googleusercontent.com/09nJkCXlDiiwnSh8gD0zGZtb0xros1qkhFendjk3DRTwO7TXZ-_Wn1S1KHwmJnus5uo5Rf0UV63wAV9RN8TYMMd24zO2mYgvPw6a-HGvUYkIWn22Kr4X9sPjZBjGe3fJBJG-QEdINUhu_8w652-zaSe7ghX_v6oKzIFN2ZpGDXmVscFZiJCrPn5WF0BZ6w" width="624" height="287" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/nJAJagGpxj2HIg9pafcFG70aWO9fmhFB6BF7r3Zxw2DUsP3oALwtSsQqNXfz5mQ5R6ua79k_XefyTC1ahrCq1plmbNnzDLaWjGY5b3NLl7Rdxe84xf1Dd1TqiVmBu1yOw9F_DdmRxVQFJB-BAWuMBkBZcEafed8NHNLFtUseiO5uMXPIRWhWRZ7rnZchFw" width="624" height="287" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1568,7 +1569,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:367px;height:308px;">
-						<img src="https://lh3.googleusercontent.com/rsRY7gfL52QMqG1WHfjbgTCEVavCVAL5EGqbd60bamAv7FA6axo52kRq-vdPL9C0wB186v56dCZncv6UkGd7s2TE90Y-Qd6WoelYsKAZGQvJXi6f7T9iBbrTe3RdHkm5UYsjQWa8nOIiZ7JZ4V6dqq1aSt38JgJ0e9pFqQXUyifVqb1_pS2Drm_dG51jNA" width="367" height="308" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/-jKAL2BrbaEuWbi_ylrRj1nigUvTQPcmlw66xTSBgE2fS45XTLns-fjTJJO-O5cU7kAh-x2ZGAn78FdE6fmZgLCSX8kTeMCNpVdsi1wTR_3ygQ9ZLdBCMNE5o6Wd34sxFfovOYWkwTH5dSNFR2B10fa9WakLYf0S0mLjGF1vieSiu9nQIU3J3ijZccDRhw" width="367" height="308" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1580,7 +1581,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:366px;height:308px;">
-						<img src="https://lh5.googleusercontent.com/ppKfCNZlV9uUe-JPmaQ93qkj2_AqhHYuD_UTHJl0EDs3C69RJBijKXu3Vt_viQEuIT8Y_-9MD-Ru5hLZm-Wj3jXl7UEZy2Ergr4vf1LxbePBRUaf5TrZnEKMsVTZSauqdvY5uee4h3qVHSCGd0Mbw2EloamtM0RqEXIkN7s-PrELJSL70U4HrdYfyk0pHw" width="366" height="308" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/GEeT5Uck-OJBG94vPlohdMAi1Ke55ysMRxqb1LEsBXyXaG0OmnefeQmMDpX9AcrEi3ugEOwrFDUL1HJv0269EFUfr02GdMP6-1edgfJb_tghRZBN6i65Qma5bz7vQ619Qo_C0q_xO-0U4YrhNsLFvRxIyJfS1RahbL1lzXZvOjJAh0m2FeRPVDj6xDuC7A" width="366" height="308" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1596,7 +1597,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:349px;height:173px;">
-						<img src="https://lh4.googleusercontent.com/HgM6Jy8WarTcdL3is7iM2Yx85nbsDsXT6A3nt5h2Cv1F8Io_ZDyne0gRdxK5FWW9yt014y3_MIeIksbSRlv3QOWiFpjacSPe3ryfmn_pAOT7ECqAbvJKgqXdDJQS_VTwU6GcpCLxRLRp_JQBPPkoLE4YG3TilwJor8_Bnj-Dr1I1oWIyUynmRAVh70pctw" width="349" height="173" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/FQV-tVNSZZuIgB1JgHLr7SxFjebYb0Pu7nQFP-TnHgppuTjtTwKd6RuQpDrQZnWXxu2OGs8GPzR34xxlkHP7Uf8nGfJIvkcq1rikGgalrPHabUWWBWsjnhthNu9FjYvqQQzNKUghiXG-OnbgKLCyRT9f_mtL_T_iDD0XRtQAfRrOKVoUM0z7OUnsfsP8Sg" width="349" height="173" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1623,7 +1624,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:287px;">
-						<img src="https://lh3.googleusercontent.com/F9fSWo747jYzAQR6kRL2Y-k5bgwvr55BTo8ewV4qu_Pvi1qychPjmuLZrM8GxUYL5Ypq5bNARVDrEVbgx0N8qu3rYZe54VcM0gkqjEWamgcTc_vLlyW2ZUKgrr1odlzCSoKJHe3M0QvalEs2VdzRLg-L_fRkcxIisr5Ehi0VtNj4_ZOlJk5KmD9nqPQ2yg" width="624" height="287" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/MpznHn4S7R8dh3hVQb64s3yJl05CrI46OyiCebqYDvRCidJ2hWFLdHxJey5qokh0MlaMnSXicgZjr0LqYsfeTY7V9kifQkrEDZR58rg0uNCzl537l0iQdxyGfrLarMB4dWSsZYcWDqxQjcYHmFV_9eaQ6T2p_IaV7FizXFEasHdDTAnqR4vmJb8NnikoIw" width="624" height="287" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1634,7 +1635,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:420px;">
-						<img src="https://lh4.googleusercontent.com/og5297jcrJFm8Z--0LjXvZywNhjZZLmhVC1zmnlKFY5PSKR95Fv4VauAgFa2vUSllLYlYQ9iYVLSBy8w4okFrDfgYswNQV1N_lYcrJDC_h0kcfidBlbxYNolFFxz1Ht_ETnZ7-SkukZVvJW1GSnUaQ7yyRsa_ZyPj2Gbcf7keqr0kMRuB9OOg8u-8AUZyw" width="624" height="420" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/yyA7RjsdBm9b8ekgrRZjkEGr5IkJXGW5gU_vLdpIRGlWQDbvQCnbaVGpnyKglOZYRn26M3jYJN5vh2UDIus9k48UEiI2BldYWmEvJsLBHpePXNJdQqYNQthRENvkVHRW2v30DCDGIgr-kH_xAC43BPbCzzXp3plQtHyHkkN2aGLU1es07-NEhJEy9fLyVg" width="624" height="420" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1665,7 +1666,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:281px;">
-						<img src="https://lh4.googleusercontent.com/L0ad8wGDiTEoQxbBrLdZUzsfx5Ex7apWRh-wlN0ZQz7vW_NU4PCUdSlaKym4uyb2yFwlHKUYdHv35_BM6nnAvLR4yfYh3iaZE3z58Lp65FaomPTArestqZDyBNluwIlL9Xt4mXJq7KCmi1YNquAP4nN-7Ju-ZySBP-mBZFHb8cdd2ResGPDjPikL7GvtAg" width="624" height="281" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/nv4E51PyWn-HCgtc-LhpYMQyxrvOuMMaYxY_P4pH6CrZP9oZDC16lZNJngOWt7gzfzWK2qJi3iD_Rz4fMXkOUcOYuinnjCV_LgKa5QK_wS_ErcXITc_EmvgI0hvcB4axEUKwqMUBEGFQKm1wKAlSqglkaeWOdWCC0L2JklHhXVcxcT9M7mrbHdjbiT_ADA" width="624" height="281" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1676,7 +1677,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:416px;">
-						<img src="https://lh5.googleusercontent.com/FadbBYxq06FOvSlySQpILte7sJT6jdYC2_NI8smoK7lwf2ks1AjfC8Q7GuSMnQd6zHJmL6EqkDE78Osu4H6oAJ4doC8-DTN5o06Ukd_yp69s6UGK49Yso-el-ZsBmQF7azqIiu1XiIhRQqvo8t4rLiqxocL-IHvex3RXOsfXYieii2NzYRk2CB31OV8Tfg" width="624" height="416" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/dttMvwn3JSWBw7wVTkh5fzZpA8gyzDoKR4ywoI3AxgZrQZKSp3jO4Y_CXH1-R-gvQy_31m7aQaE_XNLKjUCxZEWInavooNhXqf2uj0M-aUONu4amfRoI9AMsbBK9rRvJ8cjVc4sMAdy3EBtz9NjUiDK7WYB_MFYVO8-3tmKfFrwEwEbdUddCKv-FaHel5g" width="624" height="416" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1713,7 +1714,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:482px;height:367px;">
-						<img src="https://lh3.googleusercontent.com/fYN4j7erCoypdWlZG7d8tUGTPxSuRBTxWkxF8paA5HuIw6Gm1faq86Hn-nbzEej0vpFYVCN-R3iLO7P8Ekk8SzrTM8RAOdzcRnJrUsn2IkTU06mxj4cnkxJtxmb7qcRiTvor8VF0pg50PaqDHuQY4gorFr4bo0qTuPLuqimVLMOCxuATrwgt0h9CAcK3aw" width="482" height="367" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/Ic9RDoIhqg-A9GnecOge1LGLN3lEG_pCFBAUIVV_tl_UReNuMgu-3kmhxDtf1hLoDZ3D8TvpIC8GHA1hEPY2UJHjljt48W8e6kmWDuG7Ex7RMNRNc6ZiISLKw-18oFKziaPjmmYAPFxzJ2Ar6YjRNMIsSpRSk49hMeGIYJT6x2xEwnqOy3gxR6Iqlpsy5Q" width="482" height="367" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1721,7 +1722,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Collection Actions</span>
 			</h3>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Collections allow for the storage of EQL queries. If you wish to create a Collection, simply fill in the fields on the right-hand side of the pane. You will need to fill in the Name field and an EQL query in the text field below the name input. </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Collections allow for the storage of EQL queries. If you wish to create a Collection, simply fill in the fields on the right-hand side of the pane. You will need to fill in the Name field and an EQL query in the text field below the name input.</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<br/>
 				</span>
@@ -1761,7 +1762,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:439px;">
-						<img src="https://lh4.googleusercontent.com/NYMV2QDDAoZsmWF0l81sGj49z1-4RG-gfmp6GycCUPPsZrWj5FH0Up9MbG_Qxt_3JaRKjQx2IErw3iCAR7z6qjmOan0-l1_3e9c9i9erjB73o-RIegXT1NbpOto1czfcFxCcCXHnadMMms8mWJb0J2mr_0qQLcjdhbHoS5xBZDdhcsPsVuW2OAJoI6tEAQ" width="624" height="439" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/3mxvrVFnWHFHepiGygHJwEQ36IRIFPOH0v9axS8O-o54p_n2Ixz253IqXJNzwOvdY8U2TqUGR0YPKPmgnVoKCjyzXvVJVgjbp4qd4sgHosOeIN0D4qUhzmxp0Cdsgb2w8MnFUjEYm1CKvsdqgZGukF2txmtRTa5syThHtcG_brVkPIzLt3pOO9OD8Fqi9w" width="624" height="439" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1775,7 +1776,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:580px;height:317px;">
-						<img src="https://lh4.googleusercontent.com/OcYJQ3Ll-hB2-_BsDMY1jQJiNpSC-8EHy3jPQT3KqCeHu06oB17fHQFoK82ogEscd4aIWZd4GKyJdrhUxO7lsRYjnst77CBtU4iZHufW54zA6Y7Bp6fuSZgl_XoC3U_WSBolNm6BCupeaGthHOI_4BS4DxOiEpW6OQkXGwd0RLVaGJcrdSsJutuHjvRNGg" width="580" height="317" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/3dWY0c8v3cLQ7gP7N7qSWVh4hPlyJZNLcLpWWkNyKDVjiT10mVpHNkJXM_bZiSCSUMHDeGRoe0s8Lvq_vJdz93P0KEzaWrlkgITv3CFK6fpLV95XO8_WGGY-GjgCQPpoW_FVrm1tvcVihPuB7o7Kv5WdQnD6b0EwIR8E-hlmf0hXXWNaHmD6rx-NpdNNHg" width="580" height="317" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1786,7 +1787,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:392px;">
-						<img src="https://lh5.googleusercontent.com/wGMb6fSQd6-kQF-XM_p5FBkvb6S87xBjgvSbgJFH1wnZzS_6At_eMW0XJ_ft4OF2ukc_guHh0PGOq-CBhbJBdSqpd5ceQm9dBaz3bB7sXpJhuJ8-vVyWa5Yd4OdnnAee6nSmt5EoHZ7EzUhGhYWm9ax7gIdbDWjw1IuOWZXbFpgB_tPsyXwDnWgsG8q3rw" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/pBd245dBxNVMUQAbeSr_2ddJ8KJ3ybnYhq1nqwa2e8W2v6CC8_34G0IqAaLBXOmXK0ma2FsXM4MxZUuYS50MFPGGgRrED4X266xkekIWI6PvsS8GLZVt3D7VCA1kS5FuIrDa48bWb7rToGx9Ot0SocMFPyZgvWyTpw2o03_vTbqc00KP4A_9uTJ6Q2iJHg" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1835,7 +1836,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:392px;">
-						<img src="https://lh4.googleusercontent.com/1Th27ZnKS1YDVN66S63Sxss_gNj8WTSFpHcu4dH5GPsfIVAmcKP2U_uw_3_w8PsBzU3myRxi0Njx_3WxsmdSGYk0hg84IvU8tRSh3OOsgnZOIvOTW1L750eujpq4AHry_6j_W_KeTaG5_amqkaXMUIEgK4Tk_65z8H1uB1hzwwBKmIe3muVxZdyK4cN5iA" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/I10b5M66fOmixzSgHePnnkByTkR-Pdw4y1LVEjCRV0AOd9ruvs66Wj8AL1_mmcPPRs1anRC-noWhT4R-kSHul61AK4jb4b47H_AE6JISP1w5chOJ2F_0Yvo7viZyP6wuPePcUT4TtokGeyqpLgZ5oABzpBF_b10Qh1RC23KAi7yj7b0yzJaxgNFxkHlx0g" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
@@ -1844,7 +1845,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<br/>
 				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">If needed, you can click on the &ldquo;Download Group CSV&rdquo; button in order to generate a CSV file with Groups that you are allowed to edit. By default, the &ldquo;Parent Group Identifier&rdquo; field will be populated with the Group Id of the Parent Group. </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">If needed, you can click on the &ldquo;Download Group CSV&rdquo; button in order to generate a CSV file with Groups that you are allowed to edit. By default, the &ldquo;Parent Group Identifier&rdquo; field will be populated with the Group Id of the Parent Group.</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<br/>
 				</span>
@@ -1852,7 +1853,7 @@ Prompt | Template Confirmation Prompt |  
 					<br/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> Generation of the CSV may take some time. During this period the download button will be disabled until the operation has successfully completed.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Generation of the CSV may take some time. During this period the download button will be disabled until the operation has successfully completed.</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<br/>
 				</span>
@@ -1867,7 +1868,7 @@ Prompt | Template Confirmation Prompt |  
 					<br/>
 				</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> Editing the &ldquo;All devices&rdquo; group is not allowed and will be absent from the generated CSV file.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Editing the &ldquo;All devices&rdquo; group is not allowed and will be absent from the generated CSV file.</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<br/>
 				</span>
@@ -1929,7 +1930,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:291px;">
-						<img src="https://lh4.googleusercontent.com/cgHGevzkQTWLPCi2rQowiMqphy4-kLAm6GexQI_kx4m6KNX3C8r6Li8AqhULoUwMbZNFJz4t0533GdehtDoqbdaffcpJ9A-1hpKxCZgEqIqSXi6QEkB1QiRYyM182KWwLul_5jov_rvp08CYigGCttkLzHKOP1eL1RLdT1Ak3F3J2eXNvmRaiaChYx0IYw" width="624" height="291" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/wcxtvPWI2nJ1fRGms4Qj4wtDKJy6fhmRBFt50tCBng2azB5ABclqqu33vRNkFY8eYBzdA_ugaGvaqIuDcXT6x97Ig7OkvJJBne7crqVYnOvKxz85E6BH2Mg9f7AEW2HQQQ61QUjqkjKAQkeX7fSUBCbNqooBa2nOuJo6aRzB9_d0jsRcB_lkTrAkdQTohg" width="624" height="291" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1950,13 +1951,13 @@ Prompt | Template Confirmation Prompt |  
 			<br/>
 			<p dir="ltr" style="line-height:1.2;margin-top:12pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> Please ensure that you are on the Tenant that you want to manage Users for before doing alterations.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Please ensure that you are on the Tenant that you want to manage Users for before doing alterations.</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:434px;height:128px;">
-						<img src="https://lh5.googleusercontent.com/47yVs3clEBNCMzZXMTpANieYFlpib1D6H-Zns3vhC7NCyKDibYmp0Ec_qCGfcEXlNeVT--y3SPHiWQjOTlUZY9K2qhw1Mxhu4B1QHdGY8l9AYWoG9RnLya1h8t14tKOfHxWS3KctdeafA_nCBUFDM2QV6vzIbNImh424QZyLQFAPrRhNgAbaCyXyE6LGCA" width="434" height="128" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/ZJvvxXVCqiXH3Z3EosJxGzRtBtpBmI4MC6_bSiR972sTzbbiiL28UL6MVGFkXWClDj8xS6p7UslSBLQ4sTtLmIUBXSFdPTcrp8Vme38gp8DH_gbAfHDE_670VrAcwru4iLpNnzbjqHb3ZFKbxs3Flq9obH5ALtm-nCgaM7AvDo0G27ZGM2Kku43IG9T76A" width="434" height="128" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1968,7 +1969,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:459px;height:384px;">
-						<img src="https://lh6.googleusercontent.com/1va-cltG25dcAeGNkWt_RKgzS9THzadQKsppJ_-JZBugh6xPDDULR7HalkP0qQJxVuTT0IoMFrLSe4K4b8QGpI-4AiQGVy2FaxHomDl6FypESRPDkytWxM3MB8SKmw7KiWoxRhNABxxO9kwd3s6ZH9Q9WFufSmwgLW-WwBk0cEAeEyf0NmVyRksqgMO6ag" width="459" height="384" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/szLqK066yCb-DBfxwLRhEGS2sHfbMENzokacOjsJ9sCqW7247lzavi75Nlj8xlfcCqVkC-2wEtXOaXC6ykwICOoz-gxN2xDlNyuOCXHxAWJ6TKZhGM-PcBdTXQDHZgbDrjJqLFMhrmK1zxepUFTEDBsJZw7MXQnrOflvQO6mcCs69CzUhE1xUC4e81eC0Q" width="459" height="384" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -1977,7 +1978,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The second option will allow you to upload the filled CSV file. Once uploaded all valid entries will be populated in the preview pane.</span>
 			</p>
 			<p dir="ltr" style="line-height:1.2;margin-top:12pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">You can use Group names or their IDs. If you wish for a User to have access to multiple Groups, please separate each group entry with a comma. For example, an entry might look like:&nbsp;</span>
 			</p>
 			<p dir="ltr" style="line-height:1.2;text-align: center;margin-top:12pt;margin-bottom:0pt;">
@@ -2114,7 +2115,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.2;margin-top:12pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:281px;">
-						<img src="https://lh6.googleusercontent.com/lYyFNQFL9YoJTbKhEnl9mbhjv4jkbj2R2nVm7yru0TIf0HexgEw722RrxNy3n2ftJEcF47MSdj0tGjvVgDpLPIk6b_HA0sFoK6TrHuPl5pRz4nNbRw1heDCXkEljVHpKnU38lkcCXoVRHOfCN5TfPiauAPtzuSTVEN9jY3vHNANwoDfxqk2ar58xKV6joA" width="624" height="281" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/wZTqv1SFgCPM1jT7fp883Gd5HVWNUpnZprq1qMexxJ24UMEXipz2QVxOp1ufkDRXCxigK4D_vCJFZSiQEHD0ShtViMeHEXICIxLlTq0lzTn03YTVFBJjuvu8aHYoWnOXzRypz81BWgBpzZcb9UzK0DPq8cBsT3BUd8jzuHWiCjL28DfMyK5K4j8Fk9QCyQ" width="624" height="281" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2131,7 +2132,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:437px;height:124px;">
-						<img src="https://lh6.googleusercontent.com/Das4WXgfiU4okLra40IsSjhzNePRj4YhYpnLlGhPw_6jcpRnohdsjsKIbuCuNO1XvNhuCcgyPTcqFnB0wVT3JWZVywCsYjLRREflzfENEUBdYxW2pgStBL_pOhGv3lg4O6fz45u1Dxq58zD3ld5r0vw0uIOCCdXbFx58v49iy5faFgQn7DwIxSw48cRArw" width="437" height="124" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/qz9ky7uKgV_BGmdK5KStd_GFruyqrcovE0LjF8uIAJGqXXIP1aDkdvmhGHPyHK-msQDUoTY7_aAlNnuD-M-Ju8dyyWFYmistmoH9uJ3fPrDTStm6pd9QW7r-5rln2cyENwNSmX-LAnMqEeaSSP6iRBRTOzoccnf9pV_VLuX-942pfulBKIJekBhet8ecXQ" width="437" height="124" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2148,7 +2149,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:396px;">
-						<img src="https://lh6.googleusercontent.com/Q6RfzJHDP_MM4VxFYZtGzPU0pBtQdTdJUp4b8lMS9Y_BWetXZ2XmaCZ9mXbs7lWTxVTtieyOm2wBPQpLM8gFOD041jDH_Ecu7e2fIFfOZ8OhJpQgGkSI3okPrBjwYHBKbfoH8CPiknDIYUNUilB75qBdY37OhGHR6cF-qlXH3Ij9WtAcKSJH9K_nGn2zKA" width="624" height="396" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/vynRs0T65Fbb1Xf-69P-CClNSrm7eOBJf61Ol2YcC-i0z3DRaA-cQpFZhfCQFXs_yOw2o6eiWyrDc2-UQDH6t26cW3E56T28s6bQIuTMUOmnYmLgVdZCvpABlRwFjmT_S7Q2XYqrlj0Cnp2JCebDS2ws5CrUEvgmKO6RHiGcRiwEBCZalWwDQMj-jsahZg" width="624" height="396" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2164,7 +2165,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:195px;">
-						<img src="https://lh4.googleusercontent.com/mSd2tL63isGipEoTIcDIg1l3DgPmmEpuxZFFm02gM74_RgZiKT-2o59Sw0YsGyn8xBp9KujF-imkY7aiM4TY0XUweSgV6BWnNFgPX6y2Il7KSMikv93COGCSSQo_7X_NSubum3NrP8AxOmZgeocSgs0M86E-b8JaTxjXat2CSpetck0O9lF-wVq1XT_uxQ" width="624" height="195" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/Z2XNFPnL4Pmhka3QafxlsxAux-JzZZ0guWP7nnxoWhyG9qs_tJjm1iGJZI7Osv0rgzWU-iOe91zMb5Zyex1n45iumceu8vWOXYAghi4WHivC8bpw_K8ynvREmW4UjzD3zYmTAsyUzTKsssZNIjteCFI-DuBQlDAb4RyvK3AFVyFIH56C0ljZtvnxAsWdbw" width="624" height="195" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2191,7 +2192,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:417px;">
-						<img src="https://lh5.googleusercontent.com/Xj2hIwvC38QRqCS0IwRg2IEkYFaL1lKnsLDKB-LPYFpuY8bVVNfhS94eHtsHlm2Oav1xHxBFY90EWG8HuUqI1bvuXyflpGSmytqgJl6G6z_ZMNRkDbW5MtQeevkI3hidCJaeh0goV3cislHn8dCxtTCqqTQn_2DzQ8plE8uBvFZjUq6aW_qmddv0_LpyMw" width="624" height="417" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/0Z6NmOuhvoay8_pJySL2CrB-Quv95pzx2Pn7liYAsrL1TbsmqZqC3mFL_7gQMHqOknz20hDd392vPxsd0O9Cfbe0dtJlUa5GyfQBbxVLj9BNn3nN3dt4cbTOfmuRdSbGJRaeCeIt64hGduNG3IUwjx4RbBKrbU6U6FKthvgz7F5rejs7PoCjFt1pR0zctw" width="624" height="417" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2211,7 +2212,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:367px;">
-						<img src="https://lh6.googleusercontent.com/DdYIETIiZs5ezkKNE-l0Ap7Vl7ayFHaWFRWHFnK_wp-CpNakeu36C_Xb4ap-xH0Y1aM0V6yxZ6hvWfVP8QRucUXe0UJgw4wT2EfiG7xvuBUAmwb04tU3xo0Uab530B0TRRTO3vcHGfQ6oRAmXxDXO-e6TKQeSH9ZsnK5JeNpIi9ozgdFMS4Hq2NcV2YvlQ" width="624" height="367" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/GXhwXZSmLx7LGerCkKgBwy25WVRuMTVc4J9wYMgHqbxmqoGmunprs_EhudEKo9TpAEMQZWB20oYWnsXV0KqCP5tk_EwqC68wAL9OFaC_7MX8lb3bG6WV6gZh1BqjzIPMShjNlo_vv5MIxOHsQIX5UYowIJv1zGUQRU2dmVRj9cB-P2tWqzfpLBGxGQP01w" width="624" height="367" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2223,7 +2224,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:457px;height:249px;">
-						<img src="https://lh6.googleusercontent.com/BQz0HRwptKa93zPb3OX-VqEr7iJZDKlYT1uy7jWpA6pM5E1_lOAUmOsItYUc_Au6sI-n04nMvA7wYO4C-M97r7woooKLmRrEQzuO8Zntdi7gEM5gK5IhyXbSMrDK8Xt4LpEzTGf9bnXX4RZQsvZ5q_LySEXTKOTCNMzbChuJiBPd1Dx-iT-UT30DtKMQeg" width="457" height="249" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/tOLI3z-CT0GAU7r4JSCB5h6BYzHhT_WjLBFgUw_W5nbhh-jsgu0e2EZjQqkbXq-UquJlV8SvubsMbGSLCsfsCe3FbwQNIHOy1iiCj-JH5ayhL3Kw5N8-k1oi1BpgyvBDHXzIiEzXV8kcNn16exvmDPVmK1SsGTV8mC4bo73X_mqhfJn5x9DkMwA6b-wyxw" width="457" height="249" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2283,7 +2284,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:483px;height:492px;">
-						<img src="https://lh4.googleusercontent.com/g508OQ5Eiq6EfhG7FM61YzzFc4puW8dD2SdVMYjMwyzl3uAICiraFyMz9U-ag_0VsyN_aQo9_ekExs0oFNPFAyiHiTAd2HEUgzyMMd4mMVyrqrD4gnqalAmshNDm0Ara7CvWi3jr-RKeFTq64OwpI2vrdykT9lJEIHFpQMoMIsMP2gTaqJMxFST6hHuDtg" width="483" height="492" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh4.googleusercontent.com/7S2ERZp014y4LWItBgES_VVfaWC4TZE1PNPPOqLfoaLoWxEDCVX6YrzfknhrgiF8jA3C1_A20cirqqay8ONSMyA_JidXa9hooBlqWUz8h91aYl5nzWiHHTvGDCeFxkhmzk-BYo8eL3jQqIWwmycEWtanYDogPKffkaGEqyZS1xfDPVguz_zk9EbUvooDGw" width="483" height="492" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2305,7 +2306,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:392px;">
-						<img src="https://lh5.googleusercontent.com/_OamVTGD09nkORfqm0sWzkwTf59jBzpBJTAykKDtpW8-MAczs2hdFPG6--7CBJkmH4brT-XOPuAccHc6NS2SMUqv4g4wXukaBVqzxaCEQcb3dAynB_oLPOoEec1k4SOHC4fhnnZaAQpUwqZkrMMRlhWXZlaHHXH8h0RY8GbsM214JzBlE8cnCpFMuLkroA" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh5.googleusercontent.com/86OBYNxP5-Hd3KP8Uov6bELY_qqqJSPEIF55Qwjik1Fy-sTk4jbGIGW1DYEFn7DzuXqh4OpfsrZZPKBG5sIXL6SqVYO6V_r2mtjd-wI9My8F1hW5nxKtwUVSMeXcw69_3bWkj5GOEtXaOtJjK-wnxZKlKCU1tefCaEunna-AFPMv3LGhIF8QGZ0Bc00PoQ" width="624" height="392" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2323,7 +2324,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:295px;height:87px;">
-						<img src="https://lh4.googleusercontent.com/ud65B0WGsoQsE3-Hm20tM4il5p9xeMgLtwkhKCt4pvEMKsz4RBNneEb1txI45CDFWDD1zT7WA22jds-HFLiM-VQalWPUFJQqAShQHIlmTDuxEG7iBHSy89hJ76T03reRWTqt3ckKDcp2kZ5NOleyyB-REd5uxTpt_Y4SOP9UIDykI9sSbFT78RRJgHMCgQ" width="295" height="87" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh3.googleusercontent.com/tZoU7-5aOQycwsoMi3j5XR4EwHle-_LcGGP4VMuNE28WjWvmOjgou9Km699GhFgRqSPNxAwowMKmPrg_WUQSokSQql3WhIng_5-kSOp6s5YOZr3w-XeCdd9fbS8jPE4QyHn5Owfd0pyGvOzryPzgxvc1X_dO0mqACyhr1tpSfkcGlehOcdY_zQnlce58qw" width="295" height="87" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2331,7 +2332,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Geofence Creation</span>
 			</h2>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Geofence is a feature that allows you to manage your devices in a particular region. You can set them up so that if they travel outside a specified domain then the device will trigger some action (e.g., Beeping and or Lockdown). You can find more information about Geofence here: </span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Geofence is a feature that allows you to manage your devices in a particular region. You can set them up so that if they travel outside a specified domain then the device will trigger some action (e.g., Beeping and or Lockdown). You can find more information about Geofence here:</span>
 				<a href="https://www.console-docs.esper.io/geofence/#what-is-a-geofence" style="text-decoration:none;">
 					<span style="font-size:11pt;font-family:Arial;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">What is a Geofence? | Esper Console Documentation</span>
 				</a>
@@ -2344,7 +2345,7 @@ Prompt | Template Confirmation Prompt |  
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:484px;">
-						<img src="https://lh5.googleusercontent.com/MOtYTVh-IZXODG6xBYafNCMDQa45tznBvGUtIhQ3whKCtGut7EMX7WKz8whHIAnJr-_n9TnsTRycTNVZLUUQZVsVxsy5xb0FuLwEk66PwFCnoLYZk5yp-98GW5_3N0gOPDG84uG_uxtWrmujIa9OUn8DMs-2_mhKB_A2VfObTEM0SpI07DZvpGT_r55AkQ" width="624" height="484" style="margin-left:0px;margin-top:0px;"/>
+						<img src="https://lh6.googleusercontent.com/fGQCtMPQyMETCGvBfydeExhWWSunoBo098dVHl6gbshvG7AhrKG7zp-jScp7j1FYlQdQuz_Vt93djoR8spyf_-ccqTJrnOt3sdq4Rk6eX6lREIjSGTyiZyzkA_aXUAY5C_cnszab40i2aHRXvpRI67dkrZMcqwVleGiXv7DRNIfRMfUVeXZ1BbAfz5IXMg" width="624" height="484" style="margin-left:0px;margin-top:0px;"/>
 					</span>
 				</span>
 			</p>
@@ -2357,6 +2358,14 @@ Prompt | Template Confirmation Prompt |  
 			</h2>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">In some cases, users may want the same report to be generated for a particular Tenant on a periodic basis. The tool has an option to create a specific report for all devices automatically for the Tenant you are on, provided that the tool is left open. To enable this feature you will need to enable the &ldquo;Enable Schedule Report&rdquo; Preference. This Preference can be found in the &ldquo;Schedule&rdquo; section of the dialog.</span>
+			</p>
+			<br/>
+			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
+					<span style="border:none;display:inline-block;overflow:hidden;width:624px;height:391px;">
+						<img src="https://lh5.googleusercontent.com/iZJTxkx431QhHlNtQ-ydJrGI2q5F-_tLfFv-HsaaxVN3FGujp21vLRTxKTZLhIltNJSECvGQuhMtCiAk6XzhVfOjxTl6E-GUb7OcD3btxuFGhg5GGV2gSpxwtyVTOD5S6Xy8WpkTBfmyGaBx5D7LlAJzSYceltNGCAe7s4QqI5jOjgZgM8C0LGrkuA0L" width="624" height="391" style="margin-left:0px;margin-top:0px;"/>
+					</span>
+				</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
@@ -2456,7 +2465,7 @@ Prompt | Template Confirmation Prompt |  
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE:</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> If the tool is doing another task or has a window open (e.g. have a Preference dialog open) when the appointed time arrives then the scheduled report will be delayed until the tool is available. This availability check occurs every minute.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">If the tool is doing another task or has a window open (e.g. have a Preference dialog open) when the appointed time arrives then the scheduled report will be delayed until the tool is available. This availability check occurs every minute.</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
