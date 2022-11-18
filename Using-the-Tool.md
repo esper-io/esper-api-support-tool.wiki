@@ -211,8 +211,10 @@ Schedule | Report Type | The type of report should be generated at the appointed
 Schedule | Schedule Interval | Schedule Interval when the report will be regenerated. Interval is in Hours.
 Prompt | Grid Confirmation Prompt |  
 Prompt | Template Confirmation Prompt |  
-
-			</div>
+	</body>
+</html>
+<html>
+	<body>
 			<br/>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
@@ -1130,186 +1132,24 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The following JSON shows the configuration to set the browser restrictions and some other options you can set on the browser. Example JSON:</span>
 			</p>
 			<br/>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">{</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;managedAppConfigurations&quot;: {</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;com.android.chrome&quot;: {</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;URLBlacklist&quot;: [</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;https://www.omegle.com/&quot;,</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;Facebook.com&quot;,</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;instagram.com&quot;</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">],</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;URLWhitelist&quot;: [</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;*&quot;</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">],</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;IncognitoModeAvailability&quot;: &quot;1&quot;,</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;ForceGoogleSafeSearch&quot;: &quot;true&quot;,</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&quot;HomepageLocation&quot;: &quot;https://esper.io&quot;</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">}</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
-					<span class="Apple-tab-span" style="white-space:pre;"/>
-				</span>
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">}</span>
-			</p>
-			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">}</span>
-			</p>
+			`{
+	"managedAppConfigurations": {
+		"com.android.chrome": {
+			"URLBlacklist": [
+				"https://www.omegle.com/",
+				"Facebook.com",
+				"instagram.com"
+			],
+			"URLWhitelist": [
+				"*"
+			],
+			"IncognitoModeAvailability": "1",
+			"ForceGoogleSafeSearch": "true",
+			"HomepageLocation": "https://esper.io"
+		}
+	}
+}
+`
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Move a Selection of Devices</span>
 			</h3>
