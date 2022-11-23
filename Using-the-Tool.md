@@ -2277,7 +2277,7 @@ Prompt | Template Confirmation Prompt |  
 				</ul>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">How long the tool should wait until the next report. (&ldquo;Schedule Interval&rdquo; Preference)</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">How long the tool should wait (In Hours) until the next report. (&ldquo;Schedule Interval&rdquo; Preference)</span>
 					</p>
 				</li>
 				<ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;">
