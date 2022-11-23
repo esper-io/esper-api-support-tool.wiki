@@ -59,6 +59,7 @@ OS: Mac, Windows
 |[Push New App to Blueprint](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#push-new-app-to-blueprint)|
 |[Upload An Enterprise Application](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#upload-an-enterprise-application)|
 |[Geofence Creation](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#geofence-creation)|
+|[Scheduling A Report](https://github.com/esper-io/esper-api-support-tool/wiki/Using-the-Tool#scheduling-a-report)|
 |------|
 |[Keyboard Shortcut](https://github.com/esper-io/esper-api-support-tool/wiki/Keyboard-Shortcuts)|
 |------|
