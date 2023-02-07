@@ -5,6 +5,11 @@ Link: [Issues · esper-io/esper-api-support-tool (github.com)](https://github.co
 
 ### Auto-Opt
 If desired you can auto-opt into posting of issues (e.g. exceptions and some select failures) to the GitHub Issue board. You can opt-in by enabling the “Allow Auto-Posting of Issues” Preference.
+
+##  Permission Denial
+### Windows
+Try running the tool with admin privileges' by right-clicking on the executable and clicking "Run as administrator".
+
 ## Where to Find the Tool’s Logs
 ### Windows
 The Tool’s logs, ApiTool.log, can be found under the EsperApiTool folder in the Roaming App Data directory.
