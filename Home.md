@@ -4,8 +4,6 @@ The Esper API Support Tool makes use of Esper’s API to programmatically take c
 
 OS: Mac, Windows
 
-[Drive Document](https://docs.google.com/document/d/1WwDIQ-7CzQscVNFhiErbYtIwMyE34hGxE_MQWBqc9_k/)
-
 | Table of Contents |
 |------|
 |[Tool Preparation](https://github.com/esper-io/esper-api-support-tool/wiki/Tool-Preparation)|
