@@ -62,3 +62,5 @@ OS: Mac, Windows
 |[Keyboard Shortcut](https://github.com/esper-io/esper-api-support-tool/wiki/Keyboard-Shortcuts)|
 |------|
 |[Tool Support](https://github.com/esper-io/esper-api-support-tool/wiki/Tool-Support)|
+
+[Terms and Conditions](https://github.com/esper-io/esper-api-support-tool/wiki/Terms-and-Conditions)
