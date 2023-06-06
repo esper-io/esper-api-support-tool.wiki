@@ -189,6 +189,7 @@ Report | Show Apps in Device Grid | Show a list of applications in the Device In
 Report | Show Group Path Instead of Name | Show the entire Group Path instead of just a name in the Group column.
 Report | API Request Limit | The maximum amount of devices the API should return data about. E.g. If set to 5, it will only return info about 5 devices, even when there are more devices in a Group.
 Report | Load X Number of Devices in Grid | Will only load a specified amount of devices into the grid at a time. More of the same amount will be loaded once the user has scrolled down far enough.
+Report | Get Template Language | Fetches Language from the Initial Template used to provision the device. Will increase report generation speed. Not applicable for Blueprint Tenants.
 Save | Save only visible columns | When saving to a CSV file, only the columns visible in the Grids will be saved to the file.
 Save | Combine Device And Network Sheets | When saving a xlxs file combine the device and network sheets.
 Save | Maximum Split Sheet Size | Specifies the max amount of rows saved to a sheet.Max (Default): 500,000Min: 50,000
