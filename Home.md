@@ -4,6 +4,8 @@ The Esper API Support Tool makes use of Esper’s API to programmatically take c
 
 OS: Mac, Windows
 
+[Terms and Conditions](https://github.com/esper-io/esper-api-support-tool/wiki/Terms-and-Conditions)
+
 | Table of Contents |
 |------|
 |[Tool Preparation](https://github.com/esper-io/esper-api-support-tool/wiki/Tool-Preparation)|
@@ -62,5 +64,3 @@ OS: Mac, Windows
 |[Keyboard Shortcut](https://github.com/esper-io/esper-api-support-tool/wiki/Keyboard-Shortcuts)|
 |------|
 |[Tool Support](https://github.com/esper-io/esper-api-support-tool/wiki/Tool-Support)|
-
-[Terms and Conditions](https://github.com/esper-io/esper-api-support-tool/wiki/Terms-and-Conditions)
