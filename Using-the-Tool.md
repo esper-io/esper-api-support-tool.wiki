@@ -693,7 +693,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">A prompt should appear when the action is completed, similar to when doing the Setting Kiosk or Setting Multi-App mode actions.</span>
 			</p>
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
-				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Move a Devices From an Uploaded Device Information CSV File</span>
+				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Move Devices From an Uploaded Device Information CSV File</span>
 			</h3>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Generate and save a Device Information CSV file, see the &ldquo;Saving Device and Network Information&rdquo; section for more information, and then alter the Group field for each device you want to move.</span>
@@ -1611,7 +1611,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Managing Groups</span>
 			</h2>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Start off by opening the Run menu, then look under the Group submenu. Click on the &ldquo;Manage Groups&rdquo; option.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Start off by opening the Run menu, then look under the Group submenu. Click on the &ldquo;Manage Groups (Deprecated)&rdquo; option.</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;">
@@ -1784,7 +1784,7 @@ Prompt | Template Confirmation Prompt |  
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Managing Users</span>
 			</h2>
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
-				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Manage Users</span>
+				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Manage Users (Deprecated)</span>
 			</h3>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To add, remove, or modify User accounts on the selected Tenant please select the &ldquo;Manage Users&rdquo; menu option from the &ldquo;Users&rdquo; menu or use the keyboard shortcut: CTRL + U</span>
