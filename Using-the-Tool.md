@@ -632,7 +632,7 @@ Prompt | Template Confirmation Prompt |  
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
-				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Once you have entered all aliases&nbsp; and or tags to each device you want modified, we will need to apply those changes. To do this select &ldquo;Action - &gt; Set Device Alias &amp; Tags&rdquo; in the action dropdown list.</span>
+				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Once you have entered all aliases&nbsp; and or tags to each device you want modified, we will need to apply those changes. To do this select the approiate action &ldquo;Action - &gt; Set Device Alias&rdquo; or &ldquo;Action - &gt; Set Device Tags&rdquo; in the action dropdown list.</span>
 			</p>
 			<br/>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
