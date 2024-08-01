@@ -10,6 +10,9 @@ If desired you can auto-opt into posting of issues (e.g. exceptions and some sel
 ### Windows
 Try running the tool with admin privileges' by right-clicking on the executable and clicking "Run as administrator".
 
+### Mac
+If you are having issues with running the application on Mac OS please try the following. Open The EsperAPISupportTool app. If the application is blocked, navigate to the Security and Privacy section of System Preferences. Under the General tab click the lock on the bottom left and then click “Open” under the EsperAPISupportTool notification.
+
 ## Where to Find the Tool’s Logs
 ### Windows
 The Tool’s logs, ApiTool.log, can be found under the EsperApiTool folder in the Roaming App Data directory.
