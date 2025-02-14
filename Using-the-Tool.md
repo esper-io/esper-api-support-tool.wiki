@@ -813,6 +813,7 @@ Prompt | Template Confirmation Prompt |  
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Setting Device Mode</span>
 			</h3>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">There are two avenues to set a group or device to Kiosk Mode or Multi app mode.Both avenues require that you select the Groups and or Devices that you want to target.</span>
 			</p>
@@ -867,6 +868,7 @@ Prompt | Template Confirmation Prompt |  
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Clear App Data</span>
 			</h3>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">There are two avenues to set a group or device to Kiosk Mode or Multi app mode.Both avenues require that you select the Groups and or Devices that you want to target. You will also need to select an Application from the Application Tab.</span>
 			</p>
@@ -905,6 +907,7 @@ Prompt | Template Confirmation Prompt |  
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Set App State for Particular App</span>
 			</h3>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">There are two avenues to set a group or device to Kiosk Mode or Multi app mode.Both avenues require that you select the Groups and or Devices that you want to target. You will also need to select an Application from the Application Tab.</span>
 			</p>
@@ -1058,42 +1061,42 @@ Prompt | Template Confirmation Prompt |  
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_NEW_POLICY (Not available in the Field Entry Prompt; removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_NEW_POLICY (Not available in the Field Entry Prompt; removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;ADD_WIFI_AP (Not available in the Field Entry Prompt; removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;ADD_WIFI_AP (Not available in the Field Entry Prompt; removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;REMOVE_WIFI_AP (Not available in the Field Entry Prompt; removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;REMOVE_WIFI_AP (Not available in the Field Entry Prompt; removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_KIOSK_APP (removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_KIOSK_APP (removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_DEVICE_LOCKDOWN_STATE (removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_DEVICE_LOCKDOWN_STATE (removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_APP_STATE (removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;SET_APP_STATE (removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;WIPE (removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;WIPE (removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 				<li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
 					<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation">
-						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;UPDATE_LATEST_DPC (removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522))</span>
+						<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">&nbsp;&nbsp;&nbsp;&nbsp;UPDATE_LATEST_DPC (removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a>)</span>
 					</p>
 				</li>
 			</ul>
@@ -1181,7 +1184,7 @@ Prompt | Template Confirmation Prompt |  
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Install An Application</span>
 			</h3>
-<strong>Removed as of [v0.19522](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)</strong>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To install an application for select targets you will first need to select the Group(s) and or Device(s) that you want to have the app installed on. Once you made your selection, there are two methods you can use to install the app.</span>
 			</p>
@@ -1242,6 +1245,7 @@ Prompt | Template Confirmation Prompt |  
 			<h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;">
 				<span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Uninstall An Application</span>
 			</h3>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To uninstall an application for select targets you will first need to select the Group(s) and or Device(s) that you want to have the app installed on. Once you made your selection, there are two methods you can use to uninstall the app.</span>
 			</p>
@@ -1530,6 +1534,7 @@ Prompt | Template Confirmation Prompt |  
 			<h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;">
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Collections</span>
 			</h2>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The following sections will detail the actions available under the &ldquo;Collections&rdquo; submenu present in the &ldquo;Run&rdquo; menu.</span>
 			</p>
@@ -1611,6 +1616,7 @@ Prompt | Template Confirmation Prompt |  
 			<h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;">
 				<span style="font-size:16pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Managing Groups</span>
 			</h2>
+<strong>Removed as of <a href="[url](https://github.com/esper-io/esper-api-support-tool/releases/tag/v0.19522)">v0.19522</a></strong>
 			<p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
 				<span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Start off by opening the Run menu, then look under the Group submenu. Click on the &ldquo;Manage Groups (Deprecated)&rdquo; option.</span>
 			</p>
